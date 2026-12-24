@@ -144,8 +144,6 @@ Effective Search Methods
 
 <div align="center">
 
-We preserve the past so that those who come after us can still ask questions.
-
 THE KNOWLEDGE ARCHIVE · 知识档案 · v3.0
 
 </div>
