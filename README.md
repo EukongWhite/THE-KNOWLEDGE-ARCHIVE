@@ -15,7 +15,7 @@
 
 “去追寻知识，如追随一颗沉坠的星辰，超越人类思想的极限。”
 
-To follow knowledge like a sinking star,Beyond the utmost bound of human thought.
+To follow knowledge like a sinking star, Beyond the utmost bound of human thought.
 
  
 
