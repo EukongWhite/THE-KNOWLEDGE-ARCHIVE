@@ -50,45 +50,6 @@
 
 🗺️ 知识结构
 
-下面的结构图在支持 Mermaid 的阅读器中可渲染为彩色图；纯 Markdown 阅读器会直接显示其文本定义，不影响使用。
-
-    flowchart LR
-        A(("知识档案<br/>90 卷")) --> B["入门与数学<br/>1—10 卷"]
-        A --> C["自然世界<br/>11—20 卷"]
-        A --> D["生命与生存<br/>21—27 卷"]
-        A --> E["工程与技术<br/>28—37 卷"]
-        A --> F["信息与计算<br/>38—47 卷"]
-        A --> G["思维与推理<br/>48—53 卷"]
-        A --> H["社会与公平<br/>54—66 卷"]
-        A --> I["文化与创作<br/>67—72 卷"]
-        A --> J["人类文明<br/>73—85 卷"]
-        A --> K["附录与备忘<br/>86—90 卷"]
-    
-        classDef root fill:#4F46E5,color:#fff,stroke:#312E81,stroke-width:3px;
-        classDef math fill:#DBEAFE,color:#1E3A8A,stroke:#60A5FA;
-        classDef nature fill:#D1FAE5,color:#065F46,stroke:#34D399;
-        classDef life fill:#FCE7F3,color:#9D174D,stroke:#F472B6;
-        classDef tech fill:#E0E7FF,color:#3730A3,stroke:#818CF8;
-        classDef data fill:#CFFAFE,color:#155E75,stroke:#22D3EE;
-        classDef mind fill:#FEF3C7,color:#92400E,stroke:#FBBF24;
-        classDef society fill:#EDE9FE,color:#5B21B6,stroke:#A78BFA;
-        classDef art fill:#FFE4E6,color:#9F1239,stroke:#FB7185;
-        classDef history fill:#F3E8FF,color:#6B21A8,stroke:#C084FC;
-        classDef appendix fill:#E2E8F0,color:#1E293B,stroke:#64748B;
-    
-        class A root;
-        class B math;
-        class C nature;
-        class D life;
-        class E tech;
-        class F data;
-        class G mind;
-        class H society;
-        class I art;
-        class J history;
-        class K appendix;
-
-完整卷次导航
 
 <table>
   <thead>
