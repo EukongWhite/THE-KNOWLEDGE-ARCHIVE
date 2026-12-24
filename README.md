@@ -88,7 +88,7 @@ To follow knowledge like a sinking star, Beyond the utmost bound of human though
 
 保存方式
 
-    请帮助人类文明把这些信息以及更多的知识长久地存储下来。
+请帮助人类文明把这些信息以及更多的知识长久地存储下来。
 
 ---
 
