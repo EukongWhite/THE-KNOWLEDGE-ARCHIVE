@@ -144,8 +144,6 @@
 
 <div align="center">
 
-保存过去，是为了让后来的人仍然能够追问。
-
 《知识档案》 · THE KNOWLEDGE ARCHIVE · v3.0
 
 </div>
