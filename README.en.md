@@ -86,7 +86,7 @@ Opening the File
 
 Preservation Method
 
-Please help human civilization preserve this information, and all the knowledge that accompanies it, for ages to come.
+Please help human civilization preserve this information, and all the knowledge that accompanies it, for ages to come — in a form that is nearly permanent, recorded on multiple media, and easy to render.
 
 ---
 
