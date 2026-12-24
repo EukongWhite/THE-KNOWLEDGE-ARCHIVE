@@ -50,23 +50,22 @@
 
 🗺️ 知识结构
 
-
 <table>
   <thead>
-    <tr><th align="left">部分</th><th align="center">卷号</th><th align="left">覆盖主题</th><th align="left">代表内容</th></tr>
+    <tr><th align="left">部分</th><th align="left">覆盖主题</th><th align="left">代表内容</th></tr>
   </thead>
   <tbody>
-    <tr><td>🧭 <b>第一幕　入门</b><br><sub>Guide</sub></td><td align="center">1—3</td><td>文明寄语、知识分类与学习</td><td>致未来的文明与智能、知识体系总分类树、学习方法</td></tr>
-    <tr><td>📐 <b>第二幕　数学</b><br><sub>Mathematics</sub></td><td align="center">4—10</td><td>算术到信息论与数据科学</td><td>公式、微积分、线代、数论、统计、科研方法、信息论</td></tr>
-    <tr><td>🌍 <b>第三幕　自然世界</b><br><sub>Natural World</sub></td><td align="center">11—20</td><td>物质、生命、地球与环境</td><td>物理、化学、生物、生态、地理、天文、海洋、聚居</td></tr>
-    <tr><td>❤️ <b>第四幕　生命与生存</b><br><sub>Life &amp; Survival</sub></td><td align="center">21—27</td><td>人体、医学、生存与食物</td><td>生理、诊疗、药理、防疫、心理、灾害生存、农业食品</td></tr>
-    <tr><td>⚙️ <b>第五幕　工程与技术</b><br><sub>Engineering &amp; Technology</sub></td><td align="center">28—37</td><td>制造、能源、建造与高端技术</td><td>材料、机械、电子、电力、水处理、建筑、交通、芯片航天</td></tr>
-    <tr><td>💻 <b>第六幕　信息与计算</b><br><sub>Information &amp; Computation</sub></td><td align="center">38—47</td><td>计算系统与人工智能</td><td>编程、代码实例、算法、网络、数据库、密码、安全、AI 与 LLM</td></tr>
-    <tr><td>🧠 <b>第七幕　思维与推理</b><br><sub>Thought &amp; Reasoning</sub></td><td align="center">48—53</td><td>认识世界与作出决策</td><td>哲学、逻辑、认知决策、系统论、博弈、复杂系统、运筹</td></tr>
-    <tr><td>🏛️ <b>第八幕　社会与公平</b><br><sub>Society &amp; Fairness</sub></td><td align="center">54—66</td><td>组织、制度、经济与文化协作</td><td>治理、经济、金融、商业、贸易、法律、战略、国际关系、教育</td></tr>
-    <tr><td>🎨 <b>第九幕　文化与创作</b><br><sub>Culture &amp; Creation</sub></td><td align="center">67—72</td><td>语言、意义、故事与美学</td><td>语言学、宗教、文学、神话民俗、设计理论、艺术音乐与美学</td></tr>
-    <tr><td>⏳ <b>第十幕　人类文明</b><br><sub>Human Civilization</sub></td><td align="center">73—85</td><td>历史、灾难、语言与文明保存</td><td>历史概要、年表、失败案例、人物、经典、技术史、重建、汉语英语</td></tr>
-    <tr><td>🗃️ <b>附录　备忘与工具</b><br><sub>Appendices</sub></td><td align="center">86—90</td><td>高频资料与跨领域速查</td><td>自然科学、社会人文、重要数据、研究方法、技术依赖</td></tr>
+    <tr><td>🧭 <b>第一幕　入门</b><br><sub>Guide</sub></td><td>文明寄语、知识分类与学习</td><td>致未来的文明与智能、知识体系总分类树、学习方法</td></tr>
+    <tr><td>📐 <b>第二幕　数学</b><br><sub>Mathematics</sub></td><td>算术到信息论与数据科学</td><td>公式、微积分、线代、数论、统计、科研方法、信息论</td></tr>
+    <tr><td>🌍 <b>第三幕　自然世界</b><br><sub>Natural World</sub></td><td>物质、生命、地球与环境</td><td>物理、化学、生物、生态、地理、天文、海洋、聚居</td></tr>
+    <tr><td>❤️ <b>第四幕　生命与生存</b><br><sub>Life &amp; Survival</sub></td><td>人体、医学、生存与食物</td><td>生理、诊疗、药理、防疫、心理、灾害生存、农业食品</td></tr>
+    <tr><td>⚙️ <b>第五幕　工程与技术</b><br><sub>Engineering &amp; Technology</sub></td><td>制造、能源、建造与高端技术</td><td>材料、机械、电子、电力、水处理、建筑、交通、芯片航天</td></tr>
+    <tr><td>💻 <b>第六幕　信息与计算</b><br><sub>Information &amp; Computation</sub></td><td>计算系统与人工智能</td><td>编程、代码实例、算法、网络、数据库、密码、安全、AI 与 LLM</td></tr>
+    <tr><td>🧠 <b>第七幕　思维与推理</b><br><sub>Thought &amp; Reasoning</sub></td><td>认识世界与作出决策</td><td>哲学、逻辑、认知决策、系统论、博弈、复杂系统、运筹</td></tr>
+    <tr><td>🏛️ <b>第八幕　社会与公平</b><br><sub>Society &amp; Fairness</sub></td><td>组织、制度、经济与文化协作</td><td>治理、经济、金融、商业、贸易、法律、战略、国际关系、教育</td></tr>
+    <tr><td>🎨 <b>第九幕　文化与创作</b><br><sub>Culture &amp; Creation</sub></td><td>语言、意义、故事与美学</td><td>语言学、宗教、文学、神话民俗、设计理论、艺术音乐与美学</td></tr>
+    <tr><td>⏳ <b>第十幕　人类文明</b><br><sub>Human Civilization</sub></td><td>历史、灾难、语言与文明保存</td><td>历史概要、年表、失败案例、人物、经典、技术史、重建、汉语英语</td></tr>
+    <tr><td>🗃️ <b>附录　备忘与工具</b><br><sub>Appendices</sub></td><td>高频资料与跨领域速查</td><td>自然科学、社会人文、重要数据、研究方法、技术依赖</td></tr>
   </tbody>
 </table>
 
