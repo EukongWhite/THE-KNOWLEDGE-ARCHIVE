@@ -14,6 +14,7 @@
 </div>
 
 “去追寻知识，如追随一颗沉坠的星辰，超越人类思想的极限。”
+To follow knowledge like a sinking star,Beyond the utmost bound of human thought.
 
 《知识档案》是一部以纯文本形式组织的人类文明综合性知识存档。它从学习方法、数学与自然世界出发，延伸到生命生存、工程技术、计算信息、思维社会、文化创作、文明史与灾后重建，并附有五卷速查与工具备忘。
 
