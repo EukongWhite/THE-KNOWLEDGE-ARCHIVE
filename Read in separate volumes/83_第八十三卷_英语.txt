@@ -1,0 +1,420 @@
+◈━━━━━━━━━━━━━━━━━━━━━━━━━━◈
+      第八十三卷　英语
+◈━━━━━━━━━━━━━━━━━━━━━━━━━━◈
+
+内容依次整理字母与音标、自然拼读、系统语法、构词法和常用词汇。
+
+ ▍一、字母与书写
+英语用 26 个拉丁字母书写，每个字母分大写和小写两种形体：
+　大写：A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
+　小写：a b c d e f g h i j k l m n o p q r s t u v w x y z
+字母歌读音：A /eɪ/　B /biː/　C /siː/　D /diː/　E /iː/　F /ef/　G /dʒiː/　H /eɪtʃ/　I /aɪ/　J /dʒeɪ/　K /keɪ/　L /el/　M /em/　N /en/　O /əʊ/　P /piː/　Q /kjuː/　R /ɑː(r)/　S /es/　T /tiː/　U /juː/　V /viː/　W /ˈdʌbəljuː/　X /eks/　Y /waɪ/　Z /zed/（美式 /ziː/）
+书写方向：从左到右、从上到下；单词之间留空格，句首字母大写，句末用句号。人名、地名、国名、语言名首字母永远大写。
+
+ ▍二、国际音标（IPA）48 个英语音素
+音标用符号记录语音，帮助读者理解词典中的单词标音。学会音标可以提供生词读音的重要线索，但仍须同时看单词重音、音节划分与所采用的英音／美音体系；弱读、连读、语调和真实语流还需听音模仿与练习，不能保证“看音标就会读任何生词”。
+主要维度：发音部位、发音方法、清浊。元音另看高度、舌位和圆唇程度。
+　◆◆ 语音分类的三个核心维度：发音部位=气流在哪里受阻（双唇、舌尖、舌根等）；发音方法=怎么受阻（完全堵住成塞音、留缝摩擦成擦音等）；清浊=声带是否振动（摸喉头发“ssss”不振动，发“zzzz”振动）。
+
+【单元音 12 个】
+　◆◆ 长音与短音是英语元音的第一道关：/iː/ 与 /ɪ/、/uː/ 与 /ʊ/ 的长短对立能区别词义（sheep/ship）。先练准这样的“最小对立对”，往往比逐个背音标更快。
+
+　/iː/ 嘴角咧开、长音“衣”：see 看见　　/ɪ/ 短促松弛的“衣”：sit 坐
+　/e/ 短“诶”：bed 床　　/æ/ 嘴张大、介于“爱”与“诶”之间：cat 猫
+　/ʌ/ 短“啊”（开口小）：cup 杯子　　/ɑː/ 张大嘴的长“啊”：car 车
+　/ɒ/ 短“奥”（英音）：hot 热　　/ɔː/ 长“奥”：door 门
+　/ʊ/ 短促的“乌”：book 书　　/uː/ 长“乌”：food 食物
+　/ɜː/ 不卷舌的长中元音（英音，bird 的元音）：bird 鸟　　/ə/ 最放松的短“呃”（弱读音）：about 关于
+
+【双元音 8 个】（由前一个元音滑向后一个元音）
+　/eɪ/ “诶→衣”：day 日　　/aɪ/ “啊→衣”：my 我的　　/ɔɪ/ “奥→衣”：boy 男孩
+　/əʊ/ “呃→乌”：go 去　　/aʊ/ “啊→乌”：now 现在
+　/ɪə/ “衣→呃”：here 这里　　/eə/ “诶→呃”：there 那里　　/ʊə/ “乌→呃”：tour 旅行
+
+【辅音 28 个】
+　成对出现的清浊辅音（发音部位相同，清音声带不振动、浊音振动）：
+　/p/ 破（pig 猪）— /b/ 不（big 大）　　/t/ 特（ten 十）— /d/ 得（dog 狗）
+　/k/ 克（cat 猫）— /g/ 哥（go 去）　　/f/ 夫（fish 鱼）— /v/ 咬唇的“夫”（very 非常）
+　/θ/ 咬舌尖吹气（three 三，汉语无此音）— /ð/ 咬舌尖振动声带（this 这）
+　/s/ 丝（sun 太阳）— /z/ 振动的“丝”（zoo 动物园）
+　/ʃ/ 嘘（ship 船）— /ʒ/ 振动的“嘘”（usually 通常）
+　/tʃ/ 尺（chair 椅子）— /dʒ/ 织（job 工作）
+　/tr/ 戳（tree 树）— /dr/ 捉（drink 喝）　　/ts/ 次（cats 猫·复数）— /dz/ 滋（beds 床·复数）
+　其他辅音：
+　/h/ 轻哈气（he 他）　　/r/ 舌尖抬向齿龈后部但不接触（red 红，勿读成“日”）
+　/m/ 闭嘴鼻音（man 男人）　　/n/ 抵齿龈鼻音（no 不）　　/ŋ/ 舌根鼻音“嗯”（sing 唱）
+　/l/ 抵齿龈边音（like 喜欢）　　/w/ 圆唇“乌”起头（we 我们）　　/j/ “衣”起头（yes 是）
+　◆◆ 音位是一种语言里能区别意义的语音单位，音素是语音分析中的具体声音单位，两者不宜混用。这一主题采用一种常见的英式英语教学音标体系，列出 48 个符号；拼音字母及声母、韵母是拼写与教学分类，不是另一套可直接比较数量的英语音素表，故不作“英语48、拼音约32”的换算；双元音：一个音节内由两个元音滑动复合而成的音，英语的“八大双元音”都是“前清楚、后模糊”；清辅音与浊辅音：发音时声带不振动的是清辅音（如 s），振动的是浊辅音（如 z）；汉语拼音的 b、d、g 其实是不送气清音，这是中国人学浊音的难点。
+
+ ▍三、自然拼读规则
+英语拼写与发音虽不严格对应，但有规律可循，掌握下列规则可读出约七八成单词。
+
+【元音字母的基本规律】
+　1. 闭音节（辅音结尾）中元音读短音：cat /æ/、bed /e/、sit /ɪ/、hot /ɒ/、cup /ʌ/。
+　2. “元音+辅音+不发音的 e”（魔法 e）：元音读字母本名。cake /eɪ/、these /iː/、bike /aɪ/、home /əʊ/、cute /juː/。
+　3. 开音节（元音结尾）多读长音：he /iː/、go /əʊ/、no /əʊ/、we /iː/。
+　4. a 在 w 后常读 /ɒ/：wash、watch、what。
+　5. a 在 s、n、f 前，英音常读 /ɑː/：ask、glass、dance。
+
+【元音字母组合】
+　6. ai/ay 读 /eɪ/：rain、day　　7. ee/ea 多读 /iː/：see、sea（例外 bread /e/）
+　8. oa 读 /əʊ/：boat、coat　　9. ow 读 /əʊ/（slow）或 /aʊ/（cow），需分别记忆
+　10. oo 读 /uː/（food）或 /ʊ/（book、good）　　11. ou/ow 读 /aʊ/：house、cow
+　12. oi/oy 读 /ɔɪ/：oil、boy　　13. au/aw 读 /ɔː/：autumn、saw
+　14. ie 读 /aɪ/（tie、die）或 /iː/（field）　　15. ew 读 /juː/：new、few
+　16. ui 读 /uː/：fruit、juice　　17. ey 读 /eɪ/（they）或 /iː/（key）
+【r 控音节（元音后接 r，元音变味）】
+　18. ar 读 /ɑː/：car、far　　19. or 读 /ɔː/：for、horse
+　20. er/ir/ur 都读 /ɜː/：her、bird、turn　　21. air/are 读 /eə/：air、care
+　22. ear 读 /ɪə/（hear）或 /ɜː/（learn）或 /eə/（bear）　　23. oor/our 读 /ɔː/：door、four
+【辅音字母与组合】
+　24. c 在 e、i、y 前读 /s/（city、cent），其余读 /k/（cat、cold）。
+　25. g 在 e、i、y 前常读 /dʒ/（page、giant），其余读 /g/（go、bag）。
+　26. th 可读 /θ/ 或 /ð/：常见功能词 this、that、the、they 多读 /ð/，three、think、method、author、healthy 等读 /θ/，mother、father、weather 等读 /ð/。位置与“实词／虚词”都不足以统一判定，生词必须查词典标音。
+　27. sh 读 /ʃ/：ship、fish　　28. ch 读 /tʃ/：chair、China（希腊词源读 /k/：chemistry、chorus）
+　29. ph 读 /f/：photo、phone（希腊词源）　　30. ck 读 /k/：back、clock
+　31. ng 读 /ŋ/：sing、long　　32. nk 读 /ŋk/：think、bank
+　33. qu 读 /kw/：queen、quick　　34. wh 读 /w/：what、when（who 读 /h/）
+　35. -tion/-sion 读 /ʃən/：station、nation、decision　　36. -ture 读 /tʃə/：picture、nature
+　37. kn 中 k 不发音：knife、know　　38. wr 中 w 不发音：write、wrong
+　39. mb 结尾 b 不发音：climb、comb　　40. gh 多不发音（night、light）或读 /f/（laugh、enough）
+　◆◆ 自然拼读：把字母及字母组合与发音对应起来的英语识字法，相当于英语的“拼音”；魔法 e：词尾不发音的 e 会改变前面元音的读法（hat→hate），是英语拼写最重要的规则之一。
+
+【单词重音与句子节奏】多音节词有一个重读音节，读得响而长，其余弱而短：PHOtograph（照片）重音在首音节。重音错位可能被听成另一个词：IMport（名词，进口）重音在前，imPORT（动词，进口）重音在后。句子里重读音节大致等距出现，功能词（a、of、to、and）弱化快读，这是英语节奏感的来源。
+【连读四式】①辅音+元音连读：an apple 听起来像“a-napple”；②同化：did you 读成“di-jou”；③失爆：hot dog 的 t 只做口型不送气；④弱读：and 在句中常弱读为/ən/。掌握这些，听懂母语者讲话就不再吃力。
+
+【高频不规则读音词表（sight words）】
+前面 40 条规则覆盖的是“可拼读”的词，但英语最高频的词恰恰多数不规则，必须整体记忆。这组数据按类别给出，括号内为常见读音（按这一主题的英式音标体系）：
+　功能词：the /ðə/　of /ɒv/　to /tuː/　a /ə/　and /ænd/　as /æz/　is /ɪz/　are /ɑː/　was /wɒz/　were /wɜː/　been /biːn/　have /hæv/　has /hæz/　does /dʌz/　said /sed/　who /huː/　what /wɒt/　where /weə/　there /ðeə/　their /ðeə/　they /ðeɪ/　you /juː/　your /jɔː/　our /aʊə/　give /ɡɪv/
+　数词与不定代词：one /wʌn/　two /tuː/　once /wʌns/　some /sʌm/　come /kʌm/　none /nʌn/　done /dʌn/　gone /ɡɒn/
+　常见实词：eye /aɪ/　people /ˈpiːpl/　water /ˈwɔːtə/　because /bɪˈkɒz/　through /θruː/　though /ðəʊ/　thought /θɔːt/　enough /ɪˈnʌf/　rough /rʌf/　tough /tʌf/　cough /kɒf/　laugh /lɑːf/　friend /frend/　great /ɡreɪt/　break /breɪk/　steak /steɪk/　could /kʊd/　would /wʊd/　should /ʃʊd/　put /pʊt/　full /fʊl/　push /pʊʃ/　pull /pʊl/　busy /ˈbɪzi/　business /ˈbɪznəs/　woman /ˈwʊmən/　women /ˈwɪmɪn/　island /ˈaɪlənd/　aisle /aɪl/　queue /kjuː/　recipe /ˈresəpi/　Wednesday /ˈwenzdeɪ/　February /ˈfebruəri/　comfortable /ˈkʌmftəbl/　vegetable /ˈvedʒtəbl/　chocolate /ˈtʃɒklət/　restaurant /ˈrestrɒnt/
+　读音随词性变化的词：live（动词“居住”/lɪv/，形容词“活的”/laɪv/）　minute（名词“分钟”/ˈmɪnɪt/，形容词“微小的”/maɪˈnjuːt/）　use（名词 /juːs/，动词 /juːz/）　close（动词 /kləʊz/，形容词 /kləʊs/）　read（现在时 /riːd/，过去式 /red/）　wind（名词“风”/wɪnd/，动词“缠绕”/waɪnd/）
+　◆◆ 这组数据只是“必须整体记住”的一小部分。判断一个词是否规则，最可靠的办法是查词典标音；规则能帮你读出七八成单词，剩下的两三成靠这组数据和查词典补齐；弱读形式与强读形式不同：the、of、to、and、a 在自然语流中常弱化为 /ðə/、/əv/、/tə/、/ən/、/ə/。听音训练要同时记强读与弱读，只记词典里的强读形式，实际听辨时会认不出来；拼写相同而读音不同的词（live、minute、use、close、read、wind），查词典时要看词性标注，不能只记一个读音。
+
+ ▍四、词性十类
+　名词（n.）：人、物、事的名称。water、city、idea。分可数（book→books）与不可数（water、rice）。
+　◆◆ 阅读英文科技资料时，八成的拦路虎是专业名词；把每个领域的核心术语成批记住，阅读能力就建立起来了。
+
+　动词（v.）：动作或状态。run、be、seem。分及物（后接宾语 eat rice）与不及物（不接宾语 He runs）。
+　◆◆ 及物动词：后面必须带动作承受者（宾语）的动词，如 eat（吃什么）；不及物动词如 sleep，不带宾语；助动词：do、be、have、will、can 等帮助构成否定、疑问和时态的小词；英语否定疑问全靠“挪助动词”。
+
+　形容词（adj.）：修饰名词。good、red。a red book。
+　副词（adv.）：修饰动词、形容词或全句。quickly、very。He runs quickly.
+　代词（pron.）：代替名词。I、you、he、this、who。
+　◆◆ 相处原则与面对左撇子无异：使用对方自选的称呼与代词，只在与医疗、记录直接相关时才讨论生理特征。公开议论他人的性别特征是失礼行为，多数社会的主流礼仪均如此。
+
+　冠词（art.）：the（特指“这/那”）、a/an（泛指“一”）。元音前用 an（an apple）。
+　◆◆ 冠词：汉语没有的词类；a/an 表示“某一个”（泛指），the 表示“那个特定的”（特指）。
+
+　介词（prep.）：表示时空关系。in、on、at、from、with。in the box。
+　连词（conj.）：连接词句。and、but、because、if。
+　数词（num.）：one、two、first、second。
+　感叹词（int.）：oh、ah。
+
+ ▍五、五种基本句型（一切英语句子的骨架）
+　1. 主语 + 谓语（不及物动词）：The sun rises. 太阳升起。
+　2. 主语 + 谓语（及物）+ 宾语：I love you. 我爱你。
+　3. 主语 + 系动词 + 表语：She is a doctor. 她是医生。／ The soup tastes good. 汤尝起来好。
+　4. 主语 + 谓语 + 间接宾语 + 直接宾语：He gave me a book. 他给了我一本书。（＝He gave a book to me.）
+　5. 主语 + 谓语 + 宾语 + 宾语补足语：We made him king. 我们立他为王。／ I found the door open. 我发现门开着。
+　◆◆ 宾语补足语：补充说明宾语状态或身份的成分（We made him king 中的 king）。
+
+记住这五型，任何长句都能拆回骨架：先找主语和谓语动词，再看后面跟的是什么。
+　◆◆ 系动词：be、become、look、taste、seem 等连接主语与描述的动词，后面的描述部分叫表语。
+
+ ▍六、十六种时态总表（以动词 work 为例）
+时态 = 时间（现在/过去/将来/过去将来）× 状态（一般/进行/完成/完成进行）。
+
+【现在】
+　一般现在：work(s)。 习惯与真理。The earth moves around the sun. 地球绕太阳转。
+　现在进行：am/is/are working。 正在进行。I am working now. 我正在工作。
+　现在完成：have/has worked。 过去发生、影响至今。I have finished. 我已经做完了。
+　现在完成进行：have/has been working。 持续到现在还在做。I have been working for hours. 我连续干了几小时。
+【过去】
+　一般过去：worked。 过去发生、与现在无关。He came yesterday. 他昨天来过。
+　过去进行：was/were working。 过去某时正在做。I was sleeping at ten. 十点时我在睡觉。
+　过去完成：had worked。 “过去的过去”。The train had left when I arrived. 我到时火车已开走。
+　过去完成进行：had been working。 过去某点之前一直在做。
+【将来】
+　一般将来：will work / be going to work。 将要发生。It will rain. 要下雨了。
+　将来进行：will be working。 将来某时正在做。
+　将来完成：will have worked。 到将来某时已做完。I will have finished by Friday. 周五前我会做完。
+　将来完成进行：will have been working。 到将来某点已持续做多久。
+【过去将来】（从过去看将来，多用于转述）
+　would work / would be working / would have worked / would have been working
+　He said he would come. 他说过他会来。
+助记：状态决定“形”（一般=原形、进行=be+-ing、完成=have+-ed、完成进行=have been+-ing），时间只改变助动词（am/was/will/would）。
+　◆◆ 这条助记的价值：十六种时态看着吓人，其实只需记两组词——“形”只有四种（原形、be+-ing、have+-ed、have been+-ing），“时间”只有四种（am、was、will、would）。4×4 排列组合，就是十六种时态的全部秘密；时态：动词随时间和动作状态变化的形式；英语时态全体现在助动词上，汉语靠“了着过”等词表达。
+
+ ▍七、否定句与疑问句
+否定：be 和助动词（do/will/have/can）后加 not；普通动词借助 do/does/did + not + 原形。
+　He is not a doctor. ／ I do not know. ／ She did not come.
+一般疑问句（是/否回答）：把 be 或助动词提到句首，其余不动。
+　Are you ready? ／ Do you speak English? ／ Did he come?
+特殊疑问句（wh- 词提问）：疑问词 + 一般疑问句语序。
+　What is this? 这是什么？　Where do you live? 你住哪？　Why did he go? 他为什么走？
+常用疑问词：what 什么　who 谁　which 哪个　when 何时　where 何地　why 为何　how 如何　how many 多少（可数）　how much 多少（不可数/价钱）
+
+ ▍八、被动语态
+　◆◆ 被动语态：把动作承受者放到主语位置的句式；英语科技文本中极常见。
+
+结构：be + 过去分词，时态由 be 体现。
+　主动：They built the bridge. 他们建了桥。
+　被动：The bridge was built (by them). 桥被（他们）建成。科技文献偏爱被动语态（突出事物而非人）：Water is heated to 100°C. 水被加热到一百度。
+
+ ▍九、非谓语动词（动词不当谓语的三种用法）
+　to do（不定式）：表目的或将做。I came to help. 我来帮忙。To see is to believe. 眼见为实。
+　◆◆ 非谓语动词：动词变化后充当名词、形容词、状语的用法；不定式 to do、动名词 doing、过去分词 done 三种。
+
+　doing（动名词/现在分词）：表动作本身或正在进行。Swimming is healthy. 游泳有益健康。／ a running boy 奔跑的男孩。
+　done（过去分词）：表被动或完成。broken glass 碎玻璃。／ a letter written by hand 一封手写的信。
+
+ ▍十、比较级与最高级
+　短词加 -er/-est：tall → taller → tallest；big → bigger → biggest（重读闭音节双写尾字母）。
+　以 y 结尾变 i：happy → happier → happiest。
+　长词前加 more/most：beautiful → more beautiful → most beautiful。
+　不规则：good/well → better → best；bad → worse → worst；many/much → more → most；little → less → least；far → farther/further → farthest/furthest。
+　◆◆ 不规则动词：过去式和过去分词不按 -ed 规则变化的动词；最常用的动词几乎全是不规则的，只能整表背记；不规则词的应对：one、two、said 等词含有不完全符合常规拼读对应的部分，需要结合整体认记、词源和反复语境练习；不规则词比例因词表、频率与“不规则”的判定标准而异，不采用无来源的固定百分比。拼读规则与视觉词双轨并行，是英语教学中的常见做法。
+
+用法：A is bigger than B. A 比 B 大。　He is the tallest in the class. 他是班上最高的。
+
+ ▍十一、常用不规则动词表（原形—过去式—过去分词）
+　be—was/were—been　go—went—gone　come—came—come　do—did—done　have—had—had
+　get—got—got　give—gave—given　take—took—taken　make—made—made　put—put—put
+　let—let—let　keep—kept—kept　say—said—said　see—saw—seen　send—sent—sent
+　know—knew—known　think—thought—thought　eat—ate—eaten　drink—drank—drunk
+　write—wrote—written　read—read—read　speak—spoke—spoken　swim—swam—swum
+　run—ran—run　sing—sang—sung　begin—began—begun　sit—sat—sat　stand—stood—stood
+　understand—understood—understood　find—found—found　buy—bought—bought
+　bring—brought—brought　catch—caught—caught　teach—taught—taught　fight—fought—fought
+　sell—sold—sold　tell—told—told　pay—paid—paid　grow—grew—grown　throw—threw—thrown
+　blow—blew—blown　fly—flew—flown　drive—drove—driven　ride—rode—ridden
+　break—broke—broken　choose—chose—chosen　forget—forgot—forgotten　freeze—froze—frozen
+　steal—stole—stolen　wake—woke—woken　wear—wore—worn　cut—cut—cut　hit—hit—hit
+　hurt—hurt—hurt　shut—shut—shut　set—set—set　cost—cost—cost　meet—met—met
+　leave—left—left　feel—felt—felt　sleep—slept—slept　build—built—built　lose—lost—lost
+　hear—heard—heard　hold—held—held　fall—fell—fallen　draw—drew—drawn
+　bite—bit—bitten　hide—hid—hidden　win—won—won　dig—dug—dug
+
+ ▍十二、拉丁希腊词根词缀表（科技词汇的解码器）
+英语科技词汇大半由拉丁、希腊词根拼成；记住以下词根，见到生词可以拆解猜义。
+
+【希腊词根·自然与科学】
+　◆◆ 拆解示例：unbelievable = un（不）+ believe（信）+ able（能）的层层嵌套。科技英语词汇大半可以这样剥开，词根表就是这门“拆词术”的字典，见到生词先拆再查。
+
+　geo 地（geography 地理学）　hydro 水（hydrogen 氢＝生水者）　pyro 火（pyre 火葬堆）
+　aero 空气（aeroplane 飞机）　bio 生命（biology 生物学）　zoo 动物（zoology 动物学）
+　phyto 植物（phytoplankton 浮游植物）　anthropo 人（anthropology 人类学）
+　auto 自己（automatic 自动的）　tele 远（telephone 电话＝远方的声音）
+　micro 小（microscope 显微镜）　macro 大（macrocosm 宏观世界）
+　phon 声音（phonics 自然拼读法）　photo/phos 光（photograph 照片＝用光书写）
+　graph 写/记录（telegraph 电报）　logy 学科（geology 地质学）
+　meter/metry 测量（thermometer 温度计）　therm 热（thermal 热的）
+　chron 时间（chronology 年代学）　dem 人民（democracy 民主＝人民统治）
+　krat/cracy 统治（autocracy 专制）　phil 爱（philosophy 哲学＝爱智慧）
+　phob 怕（hydrophobia 恐水症）　polis/polit 城市（politics 政治）
+　cosm 宇宙/秩序（cosmos 宇宙）　sphair/sphere 球（atmosphere 大气层）
+　cycl 圆（bicycle 自行车＝两个圆）　dynam 力（dynamics 动力学）
+　electr 琥珀/电（electricity 电，古希腊人以琥珀摩擦起电得名）
+　techn 技艺（technology 技术）　path 感受/病（sympathy 同情、pathology 病理学）
+　neur 神经（neurology 神经学）　derm 皮肤（dermatology 皮肤学）
+　osteo 骨（osteoporosis 骨质疏松）　h(a)em 血（haemoglobin 血红蛋白）
+　cardi 心（cardiac 心脏的）　pneumon 肺（pneumonia 肺炎）
+　gastr 胃（gastric 胃的）　psych 心灵（psychology 心理学）
+　theo 神（theology 神学）　aster/astr 星（astronomy 天文学）
+　helio 太阳（helium 氦，最先在太阳光谱中发现）　lith 石（Neolithic 新石器时代）
+　iso 相等（isotope 同位素）　neos 新（Neolithic 新石器时代）
+【拉丁词根·动作与万物】
+　aqua 水（aquarium 水族馆）　terra 地（territory 领土）　ign 火（ignite 点燃）
+　vent 风（ventilation 通风）　sol 太阳（solar 太阳能）　lun 月（lunar 月球的）
+　stell 星（constellation 星座）　vit 生命（vitamin 维生素）　mort 死（mortality 死亡率）
+　carn 肉（carnivore 食肉动物）　herb 草（herbivore 食草动物）　omni 全（omnivore 杂食动物）
+　dent 牙（dentist 牙医）　manu 手（manual 手工的）　ped 脚（pedal 踏板）
+　capit 头（capital 首都/资本）　cord/cor 心（cordial 衷心的）
+　lingu 舌/语言（bilingual 双语的）　scrib/script 写（describe 描述）
+　dic/dict 说（dictionary 词典）　audi 听（audience 听众）
+　vid/vis 看（video 视频）　spect 看（inspect 检查）
+　port 运（transport 运输）　duc/duct 引导（educate 教育＝引出潜能）
+　fac/fect 做（factory 工厂）　mov/mot 动（motion 运动）
+　ject 投掷（inject 注射）　mit/miss 送（transmit 传送）
+　ten/tin 握住（contain 包含）　cap/cept 抓取（capture 捕获）
+　fer 携带（transfer 转移）　pon/pos 放置（position 位置）
+　sta/sist 站立（station 站）　cur/curs 跑（current 水流/电流）
+　ven/vent 来（invent 发明＝偶然来到）　leg/lect 选/读（select 选择）
+　rupt 破（erupt 爆发）　fract 折（fracture 骨折）
+　vert/vers 转（convert 转变）　volv 滚转（revolution 革命/旋转）
+　tend/tens 伸展（extend 延伸）　press 压（pressure 压力）
+　tract 拉（tractor 拖拉机）　pel/puls 推（propel 推进）
+　clud/clus 关闭（include 包括）　struct 建造（construct 建设）
+　numer 数（number 数字）　magn 大（magnify 放大）　min 小（minute 微小的）
+　prim 第一（primary 首要的）　fin 终/界（finish 完成）　long 长（longitude 经度）
+　brev 短（abbreviate 缩写）　alt 高（altitude 海拔）　lat 宽（latitude 纬度）
+　grav 重（gravity 重力）　lev 轻/举（lever 杠杆）　dur 硬/久（durable 耐用的）
+　nov 新（innovate 创新）　ann 年（annual 每年的）　noct 夜（nocturnal 夜行的）
+　di 日（diary 日记）　urb 城（urban 城市的）　agr 田（agriculture 农业）
+　dom 房屋/统治（domestic 家庭的）　leg 法（legal 法律的）　jur 发誓/法律（jury 陪审团）
+　pac 和平（Pacific 太平洋）　bell 战争（rebellion 叛乱）　am 爱（amateur 爱好者）
+　cred 相信（credit 信用）　sci 知道（science 科学）　mem 记（memory 记忆）
+　ment 心智（mental 精神的）　anim 生命/灵魂（animal 动物）　corp 身体（corpse 尸体）
+　nat 出生（nature 自然）　gen 出生/种类（generation 一代）　mater 母（maternal 母亲的）
+　pater 父（paternal 父亲的）　liber 自由（liberty 自由）　serv 服务/奴（servant 仆人）
+　reg/rect 统治/正（rule 规则的来源）　popul 人民（population 人口）　civ 公民（civil 公民的）
+　milit 士兵（military 军事的）　sign 记号（signal 信号）　form 形状（form 形式）
+　son 声音（sound 声音）　luc/lum 光（illuminate 照亮）　umbr 影（umbrella 伞）
+　terr 使怕（terror 恐怖）　rid/ris 笑（ridiculous 可笑的）　plac 使平/喜（placebo 安慰剂）
+　tang/tact 触（contact 接触）　sent/sens 感觉（sense 感觉）　dorm 睡（dormitory 宿舍）
+　ambul 走（ambulance 救护车）　vol 意愿（volunteer 志愿者）　val 价值/强（value 价值）
+【常用前缀（改变词义）】
+　un- 不（unhappy）　re- 再（rebuild）　in-/im- 不（incorrect、impossible）
+　dis- 否定/分开（disappear）　pre- 前（prewar）　post- 后（postwar）
+　anti- 反（antibiotic 抗生素）　pro- 亲/向前（progress）　sub- 下（subway）
+　super- 上/超（superman）　inter- 之间（international）　trans- 跨越（transport）
+　ex- 出（export）　co-/con- 共同（cooperate）　de- 去除/向下（deforest）
+　ad- 朝向（advance）　en- 使进入（enlarge）　fore- 预先（foresee）
+　mis- 错误（mistake）　non- 非（nonstop）　over- 过度（overwork）　under- 不足（undersea）
+　semi- 半（semicircle）　mono- 一（monopoly）　bi- 二（bicycle）　tri- 三（triangle）
+　multi-/poly- 多（multimedia、polygon）　micro- 微小（microchip）　mega- 巨大/百万（megacity）
+　hyper- 超过（hypertension 高血压）　hypo- 低于（hypothermia 体温过低）
+　neo- 新（neonatal 新生儿的）　pseudo- 假（pseudonym 假名）　tele- 远（telescope）
+【常用后缀（决定词性）】
+　-tion/-sion 名词（education）　-ment 名词（government）　-ness 名词（darkness）
+　-ity 名词（electricity）　-ism 主义/学说（socialism）　-ist 从事者（scientist）
+　-er/-or 人/器（teacher、tractor）　-ee 承受者（employee）　-ship 状态（friendship）
+　-ful 充满（useful）　-less 没有（hopeless）　-ous 多……的（dangerous）
+　-al ……的（natural）　-ic ……的（electric）　-ive 有……性（active）
+　-able/-ible 能……的（readable）　-ly 副词（quickly）　-ize 使……化（modernize）
+　-ify 使成为（purify）　-en 使变成（strengthen）　-ology ……学（biology）
+　-graphy 记录法（geography）　-meter 计（speedometer）　-scope 观察镜（telescope）
+　-phobia 恐惧症　-phile 爱好者　-cide 杀（pesticide 杀虫剂）
+　-itis 炎症（appendicitis 阑尾炎）　-ectomy 切除术（appendectomy 阑尾切除术）
+　◆◆ 词根：单词的核心部件，携带基本意义；一个词根能派生出一整族单词；词缀：附着在词根上改变意义（前缀）或词性（后缀）的部件，如 rebuild = re-（再）+ build（建造）；拉丁希腊词根：英语科技词汇的两大来源；hydro-（水）+ -gen（产生）= hydrogen（氢），元素名称几乎都是这样拼成的。
+
+【其他构词法：合成、转化、缩略与逆构词】
+合成（compound）：两个或多个词合成一个新词。例：water + fall → waterfall（瀑布）；note + book → notebook（笔记本）；long + term → long-term（长期的）；ice + cream → ice cream（冰淇淋）。
+　◆◆ 合成词的重音常落在第一部分（ˈwaterfall、ˈnotebook），但有例外；书写形式有连写、分写、连字符三种，同一词在不同词典中可能不同，以所用词典为准。
+
+转化（conversion）：不改变词形，只改变词性。例：water 由名词“水”转为动词“浇水”（water the flowers）；run 由动词转为名词（a run）；chair 转为动词“主持”（chair a meeting）；empty 由形容词转为动词“倒空”。
+　◆◆ 转化与派生（加词缀）的区别：派生改变词形（happy → happiness），转化不改变词形。判断是否转化，看句法位置：the water（名词）与 to water（动词）。
+
+缩略（abbreviation）：首字母缩略词（acronym）——laser（light amplification by stimulated emission of radiation）、radar（radio detection and ranging）、NASA；混合词（blend）——brunch（breakfast + lunch）、smog（smoke + fog）、motel（motor + hotel）；截短词（clipping）——ad（advertisement）、phone（telephone）、lab（laboratory）、photo（photograph）。
+　◆◆ 首字母缩略词分两类：一类读作单词（laser、radar、NASA），一类逐字母读（FBI、CPU、DNA）。是否加句点（U.S.A.／USA）随文体与机构规定，不必强行统一。
+
+逆构词（back-formation）：由较长的词去掉词缀造出较短的词。例：babysitter → babysit；editor → edit；television → televise；donation → donate。
+　◆◆ 逆构词是“先有长词、后有短词”，与派生的方向相反。并非所有看起来像词缀的部分都能逆构：worker 不能推出一个“work 的动词义”，因为 work 本来就是动词。
+
+ ▍十三、Swadesh 核心词表（约 200 个最稳定的人类词汇，英汉对照）
+这份词表收录的是所有语言中最古老、最难被替换的词（人称、身体、自然、基本动作），是语言之间互译互学的地基。
+　◆◆ 斯瓦迪士词表的价值与局限：核心词确实比文化词更稳定，但“最稳定词表”的具体清单在不同研究中略有出入，把它用于测算语言分化年代也存在争议；作为应急交流的基础词汇，则没有什么争议。
+
+【人称与指示】
+　I 我　you 你　he 他　she 她　it 它　we 我们　you 你们　they 他们
+　this 这　that 那　here 这里　there 那里　who 谁　what 什么　where 哪里　when 何时
+　how 怎样　not 不　all 全部　many 许多　some 一些　few 少数　other 别的
+【数词】one 一　two 二　three 三　four 四　five 五
+【性状】
+　big 大　long 长　wide 宽　thick 厚　heavy 重　small 小　short 短　narrow 窄　thin 薄
+　red 红　green 绿　yellow 黄　white 白　black 黑　warm 暖　cold 冷　full 满
+　new 新　old 旧　good 好　bad 坏　rotten 腐烂的　dirty 脏　straight 直　round 圆
+　sharp 锋利　dull 钝　smooth 滑　wet 湿　dry 干　correct 对　near 近　far 远　right 右　left 左
+【人与动物】
+　woman 女人　man 男人　person 人　child 孩子　wife 妻　husband 夫　mother 母　father 父
+　animal 动物　fish 鱼　bird 鸟　dog 狗　louse 虱　snake 蛇　worm 虫
+【植物】tree 树　forest 森林　stick 枝条　fruit 果实　seed 种子　leaf 叶　root 根　bark 树皮　flower 花　grass 草　rope 绳
+【身体】
+　skin 皮肤　meat 肉　blood 血　bone 骨　fat 脂肪　egg 蛋　horn 角　tail 尾
+　feather 羽毛　hair 毛发　head 头　ear 耳　eye 眼　nose 鼻　mouth 嘴　tooth 牙
+　tongue 舌　nail 指甲　foot 脚　leg 腿　knee 膝　hand 手　wing 翅　belly 腹
+　guts 肠　neck 颈　back 背　breast 胸　heart 心　liver 肝
+【动作】
+　drink 喝　eat 吃　bite 咬　suck 吸　spit 吐　vomit 呕　blow 吹　breathe 呼吸
+　laugh 笑　see 看　hear 听　know 知道　think 想　smell 闻　fear 怕　sleep 睡
+　live 活　die 死　kill 杀　fight 打　hunt 猎　hit 击　cut 切　split 劈
+　stab 刺　scratch 抓　dig 挖　swim 游　fly 飞　walk 走　come 来　lie 躺
+　sit 坐　stand 站　turn 转　fall 落　give 给　hold 拿　squeeze 挤　rub 擦
+　wash 洗　wipe 抹　pull 拉　push 推　throw 扔　tie 绑　sew 缝　count 数
+　say 说　sing 唱　play 玩　float 浮　flow 流　freeze 冻　swell 肿
+【自然】
+　sun 太阳　moon 月亮　star 星　water 水　rain 雨　river 河　lake 湖　sea 海
+　salt 盐　stone 石　sand 沙　dust 尘　earth 土　cloud 云　fog 雾　sky 天
+　wind 风　snow 雪　ice 冰　smoke 烟　fire 火　ash 灰　burn 烧　road 路　mountain 山
+【时间与关系】
+　night 夜　day 白天　year 年　at 在　in 在……里　with 和/用　and 和　if 如果　because 因为　name 名字
+　◆◆ Swadesh 词表：语言学家斯瓦迪士编制的核心词表，收录各语言中最不易借用替换的词，用于比较语言亲疏，也是最值得优先互译的词。
+
+ ▍十四、奥格登基本英语体系与特色搭配
+
+奥格登于 1930 年设计基本英语（Basic English），以 850 个词探索用有限词汇和固定组合表达日常思想。它是英语教学史上的受控词汇实验，不表示掌握这些词便能理解全部专业文本；实际学习仍须结合词频、语法和真实语料。
+
+受控词汇的表达力主要来自搭配，而不是孤立词数。例如：make a decision（做决定）、take part in（参加）、give attention to（注意）、have a look at（看一看）、put something into use（把某物投入使用）、keep in touch（保持联系）。学习时应把搭配作为一个意义单位，同时注意介词、宾语和语序；不能逐字替换后仍假定搭配成立。
+　◆◆ 基本英语的价值在于示范“用少量高频词组织表达”的方法。具体高频词形与中文释义集中在下一节的分级词表，避免同一单词在两套表中反复出现。
+
+ ▍十五、高频英语词汇分级表
+
+本表收录 860 个词条（100+346+414，含常见屈折形式），按真实文本出现频率分级。覆盖率随语料、词形归并与多义词统计口径而变，不把“前 100 词覆盖多少文本”写成脱离语料的固定保证。
+
+第一级　超高频 100 词：
+
+the 这/那（定冠词）　be 是　to 到/向　of …的　and 和　a 一（不定冠词）　in 在…里　that 那　have 有　I 我　it 它　for 为了　not 不　on 在…上　with 和/用　he 他　as 作为/像　you 你/你们　do 做
+at 在　this 这　but 但是　his 他的　by 被/由　from 从　they 他们　we 我们　say 说　her 她/她的　she 她　or 或者　an 一（元音前）　will 将要　my 我的　one 一　all 全部　would 会（will 的过去）　there 那里　their 他们的　what 什么　so 所以/如此　up 向上　out 出去　if 如果　about 关于　who 谁　get 得到　which 哪个　go 去　me 我（宾格）
+when 当…时　make 做　can 能　like 喜欢/像　time 时间　no 不/没有　just 仅仅/刚才　him 他（宾格）　know 知道　take 拿　people 人们　into 进入　year 年　your 你的　good 好　some 一些　could 能（can 的过去）　them 他们（宾格）　see 看见　other 其他的　than 比　then 然后　now 现在　look 看　only 只　come 来　its 它的　over 越过
+think 想　also 也　back 回/背　after 在…后　use 用　two 二　how 怎样　our 我们的　work 工作　first 第一　well 好/井　way 方式/路　even 甚至　new 新　want 想要　because 因为　any 任何　these 这些　give 给　day 天　most 最/大多数　us 我们（宾格）
+
+第二级　常用 346 词（学完后累计约 450 词）：
+
+【动词】本栏保留高频词的原形与常见变形；带括号者先给词形，再注对应原形，避免把变形当作无联系的孤立词条。is 是（be 的第三人称单数）　are 是（be 的复数／第二人称形式）　was 是（be 的过去式，一／三人称单数）　were 是（be 的过去式，复数及第二人称）　been 是（be 的过去分词）　has 有（have 的第三人称单数）　had 有（have 的过去式／过去分词）　did 做（do 的过去式）　done 做（do 的过去分词）　said 说（say 的过去式）　went 去（go 的过去式）　came 来（come 的过去式）　got 得到（get 的过去式）　made 做（make 的过去式）　took 拿（take 的过去式）　saw 看见（see 的过去式）　knew 知道（know 的过去式）　thought 想（think 的过去式）　found 发现（find 的过去式）　gave 给（give 的过去式）　told 告诉（tell 的过去式）　asked 问（ask 的过去式）　became 成为（become 的过去式）　left 离开（leave 的过去式）　felt 感觉（feel 的过去式）　meant 意思是（mean 的过去式）　began 开始（begin 的过去式）　seemed 似乎（seem 的过去式）
+turned 变成／转动（turn 的过去式）　tried 尝试（try 的过去式）　called 呼叫／称呼（call 的过去式）　may 可以　might 可能　must 必须　should 应该　need 需要　help 帮助　show 展示　hear 听见　play 玩/演奏　run 跑　move 移动　live 生活　believe 相信　hold 握住　bring 带来　happen 发生　write 写　sit 坐　stand 站立　lose 失去　pay 支付　meet 遇见　include 包括　continue 继续　set 设置　learn 学习　change 改变　lead 领导　understand 理解　watch 观看　follow 跟随　stop 停止
+create 创造　speak 说话　read 读　allow 允许　add 添加　spend 花费　grow 生长　open 打开/开着的　walk 走　win 赢　offer 提供　remember 记得　consider 考虑　buy 买　wait 等待　serve 服务　die 死　send 发送　expect 期望　build 建造　stay 停留　fall 落下　cut 切　reach 到达　kill 杀死　remain 保持　suggest 建议　raise 举起/筹集　pass 通过　sell 出售　require 需要　report 报告　decide 决定　pull 拉　agree 同意　design 设计
+approach 接近
+【名词】world 世界　life 生活/生命　hand 手　part 部分　place 地方　case 情况　company 公司　system 系统　program 程序　question 问题　number 数字　point 点/要点　home 家　room 房间　area 地区　story 故事　fact 事实　right 右边/权利　study 学习　book 书　eye 眼睛　job 工作　word 单词　issue 议题　side 边　kind 种类；善良的（兼收两类常用义，后表不再复述）　head 头　house 房子　power 力量/电力　hour 小时　game 游戏　line 线　end 末端　member 成员　law 法律　car 汽车
+city 城市　community 社区　name 名字　team 队伍　minute 分钟　idea 主意　kid 孩子　parent 父母一方　face 脸　level 水平　office 办公室　door 门　health 健康　person 人　art 艺术　war 战争　history 历史　party 聚会/政党　result 结果　morning 早晨　reason 理由　research 研究　guy 小伙子　moment 时刻　air 空气　teacher 教师　force 力　education 教育　foot 脚　age 年龄　policy 政策　everything 一切　process 过程
+music 音乐　market 市场　sense 感觉　nation 国家/民族　plan 计划　college 学院　interest 兴趣/利息　death 死亡　experience 经验　effect 效果　class 班级/阶级　control 控制　care 照料　field 领域　development 发展　role 角色　effort 努力　rate 比率　heart 心　drug 药物　leader 领导者　light 光　voice 声音　wife 妻子　police 警察　mind 头脑　price 价格　decision 决定　son 儿子　view 观点　relationship 关系　town 城镇
+road 路　arm 手臂　difference 差别　value 价值　building 建筑　action 行动　model 模型　season 季节　society 社会　tax 税　director 主管　position 位置　player 选手　record 记录　paper 纸/论文　space 空间　ground 地面　event 事件　official 官员　center 中心　couple 一对　site 地点　project 项目　activity 活动　star 星　table 桌子　oil 石油　situation 情况　cost 成本　figure 数字/人物　street 街道　image 图像
+itself 它自己　phone 电话　data 数据　bank 银行　cell 细胞　stage 舞台　sun 太阳　energy 能源
+【形容词与副词】very 非常　too 太/也　here 这里　much 许多　more 更多　little 少/小　few 少数　big 大　small 小　old 老/旧　young 年轻　long 长　short 短　high 高　low 低　great 伟大　large 大　own 自己的　same 相同　different 不同　important 重要　public 公共的　able 能够的　best 最好　better 更好　bad 坏　real 真实　whole 整个　full 满　free 自由/免费　sure 确定　clear 清楚　easy 容易　hard 难/硬　early 早　late 晚　human 人类
+local 当地　social 社会　national 国家　major 主要　certain 确定　possible 可能　likely 可能　current 当前　present 现在/出席　past 过去　future 未来　true 真实　strong 强　weak 弱　happy 幸福　ready 准备好　often 经常　always 总是　usually 通常　sometimes 有时　never 从不　again 再次　once 一次　together 一起　maybe 也许　almost 几乎　enough 足够　quite 相当　still 仍然　yet 还　already 已经　ago 以前　later 后来
+yesterday 昨天　tomorrow 明天　every 每个　each 各自　both 两者　either 任一　another 另一个　such 这样的
+【介词与连词】under 在…下　between 在…之间　through 穿过　during 在…期间　before 在…前　above 在…上方　below 在…下方　without 没有　within 在…之内　along 沿着　across 横过　around 围绕　among 在…之中　against 反对　toward 朝向　although 虽然　though 虽然　while 当…时/然而　since 自从/因为　until 直到　unless 除非　whether 是否　nor 也不　despite 尽管　except 除了　beyond 超出　via 经由
+
+第三级　次常用 414 词（三级合计 860 词；覆盖率取决于语料、词形归并与多义词统计口径，不给出无来源的固定比例）：
+
+【人与社会】state 国家/州　capital 首都/资本　village 村庄　citizen 公民　voter 选民　election 选举　vote 投票　president 总统　minister 部长　judge 法官　lawyer 律师　crime 罪行　prison 监狱　freedom 自由　democracy 民主　republic 共和国　constitution 宪法　military 军事　soldier 士兵　army 军队　weapon 武器　peace 和平　conflict 冲突　agreement 协议　treaty 条约　border 边界　population 人口　culture 文化
+religion 宗教　tradition 传统　custom 习俗　media 媒体　news 新闻　newspaper 报纸　journalist 记者　advertising 广告　broadcast 广播　organization 组织　government 政府（正式）
+【经济与商业】economy 经济　economic 经济的　trade 贸易　corporation 大公司　factory 工厂　product 产品　production 生产　consumer 消费者　customer 顾客　supply 供给　demand 需求　wage 工资　salary 薪水　income 收入　profit 利润　loss 亏损　debt 债务　credit 信用　loan 贷款　investment 投资　investor 投资者　stock 股票　share 股份　bond 债券　cash 现金　currency 货币　dollar 美元　euro 欧元　pound 英镑　yen 日元
+budget 预算　finance 金融　financial 金融的　account 账户　balance 余额　invoice 发票　contract 合同　partner 合伙人　employee 雇员　employer 雇主　manager 经理　management 管理　department 部门　staff 员工　brand 品牌　advertisement 广告（具体一条）　marketing 营销　sale 销售　purchase 购买　goods 货物　commodity 商品　resource 资源　raw 原材料的　capitalism 资本主义　socialism 社会主义
+【科学技术】computer 计算机　internet 互联网　software 软件　hardware 硬件　screen 屏幕　keyboard 键盘　mouse 鼠标　printer 打印机　camera 相机　video 视频　audio 音频　file 文件　password 密码　email 电子邮件　website 网站　database 数据库　network 网络　digital 数字的　electronic 电子的　mobile 移动的/手机　radio 收音机　television 电视　satellite 卫星　robot 机器人　machine 机器　engine 发动机　motor 马达
+battery 电池　electricity 电　wire 电线　switch 开关　circuit 电路　signal 信号　frequency 频率　wave 波　laser 激光　chip 芯片　code 代码　science 科学　scientific 科学的　scientist 科学家　theory 理论　experiment 实验　technology 技术　technique 技艺　mathematics 数学　calculate 计算　calculation 计算（名词）　formula 公式　equation 方程　measurement 测量　instrument 仪器　device 装置　tool 工具
+equipment 设备
+【数学与计量】zero 零　hundred 百　thousand 千　million 百万　billion 十亿　unit 单位　measure 测量　size 尺寸　length 长度　width 宽度　depth 深度　speed 速度　distance 距离　volume 体积　angle 角度　circle 圆　square 正方形　triangle 三角形　cube 立方体　sphere 球　average 平均　total 总计　amount 数量　ratio 比率　scale 比例/刻度　percent 百分比　degree 度/程度　half 一半　quarter 四分之一　plus 加　minus 减　multiply 乘　divide 除　equal 相等　approximate 近似　precise 精确　error 误差
+【自然与环境】land 陆地　sea 海　river 河　lake 湖　island 岛　coast 海岸　desert 沙漠　forest 森林　weather 天气　climate 气候　temperature 温度　nature 自然　environment 环境　gas 气体　liquid 液体　solid 固体　metal 金属　plastic 塑料　wood 木材　stone 石头　soil 土壤　pollution 污染　waste 废物　recycle 回收　renewable 可再生的　earth 地球　planet 行星　moon 月球　ocean 海洋　wind 风　storm 暴风雨　flood 洪水　drought 干旱　earthquake 地震　volcano 火山　mineral 矿物　chemical 化学的　substance 物质　element 元素
+【身体与健康】skin 皮肤　bone 骨　brain 大脑　blood 血液　disease 疾病　pain 疼痛　fever 发烧　wound 伤口　virus 病毒　medicine 药　medical 医学的　doctor 医生　hospital 医院　nurse 护士　patient 病人　treatment 治疗　cure 治愈　symptom 症状　infection 感染　injury 损伤　exercise 锻炼　diet 饮食　nutrition 营养　weight 重量　height 高度　lung 肺　stomach 胃　muscle 肌肉　nerve 神经　rest 休息　recover 恢复
+【学校与学习】school 学校　student 学生　classroom 教室　lesson 课程　homework 家庭作业　exam 考试　test 测验　grade 年级/分数　subject 学科　knowledge 知识　skill 技能　language 语言　dictionary 词典　sentence 句子　grammar 语法　pronunciation 发音　spelling 拼写　alphabet 字母表　physics 物理学　chemistry 化学　biology 生物学　geography 地理学　literature 文学　essay 短文　article 文章　text 文本　paragraph 段落　meaning 意思　translation 翻译
+【情感与判断】hope 希望　wish 愿望　desire 渴望　joy 喜悦　pleasure 快乐　sad 悲伤　angry 愤怒　fear 恐惧　afraid 害怕　anger 愤怒（名词）　surprise 惊讶　wonder 惊奇/想知道　doubt 怀疑　trust 信任　respect 尊重　honest 诚实　brave 勇敢　calm 平静　proud 自豪　ashamed 羞愧　guilty 内疚　innocent 无辜　correct 正确　wrong 错误　mistake 错误　fault 过错　evidence 证据　proof 证明　truth 真相　lie 谎言　opinion 意见
+attitude 态度　behavior 行为　character 性格　quality 品质　virtue 美德　wisdom 智慧　stupid 愚蠢　smart 聪明　clever 聪明　wise 明智　beautiful 美丽　ugly 丑陋　dangerous 危险　safe 安全
+【日常动词（进阶）】apply 申请/应用　argue 争论　arrive 到达　avoid 避免　break 打破　burn 燃烧　carry 携带　catch 抓住　choose 选择　close 关闭　compare 比较　complete 完成　connect 连接　contain 包含　cover 覆盖　cry 哭　damage 损害　describe 描述　destroy 摧毁　discover 发现　discuss 讨论　draw 画/拉　drive 驾驶　drop 掉落　dry 干燥　explain 解释　express 表达　fill 填满　fix 修理　fly 飞　forget 忘记　gather 聚集
+hurry 匆忙　identify 识别　imagine 想象　improve 改善　inform 通知　insist 坚持　introduce 介绍　join 加入　jump 跳　laugh 笑　lay 放置　lift 举起　manage 管理　miss 错过/想念　mix 混合　notice 注意到　operate 操作　order 命令/订购　perform 执行　pick 挑选　pour 倾倒　prefer 更喜欢　prepare 准备　prevent 阻止　produce 生产　promise 承诺　protect 保护　prove 证明　push 推　receive 收到　recognize 认出　reduce 减少
+refuse 拒绝　regard 看待　remove 移除　reply 回复　return 返回　save 拯救/节省　shout 喊叫　smile 微笑　smell 闻　solve 解决　suffer 遭受　support 支持　survive 幸存　teach 教　touch 触摸　transport 运输　travel 旅行　undergo 经历　vary 变化　visit 访问
+
+ ▍十六、英美差异与语域（register）
+
+一、拼写差异（同一词两种写法，含义相同）
+　-our／-or：colour／color、favour／favor、labour／labor、humour／humor。
+　-ise／-ize：organise／organize、realise／realize、recognise／recognize。
+　-re／-er：centre／center、metre／meter、theatre／theater、fibre／fiber。
+　-ll-／-l-：travelling／traveling、cancelled／canceled、jewellery／jewelry。
+　-ce／-se：defence／defense、offence／offense、licence（英式名词）／license（美式两用）。
+　其他：grey／gray、programme／program、catalogue／catalog、tyre／tire、plough／plow。
+　◆◆ 拼写差异不影响词义，也不存在“英式一定比美式正确”的问题；写作时选定一种体系并全文一致即可。技术文档若指定了语言代码（en-GB、en-US），应按该代码书写。
+
+二、常用词汇差异
+　autumn／fall（秋天）　lift／elevator（电梯）　flat／apartment（公寓）　lorry／truck（卡车）　petrol／gasoline（汽油）　underground／subway（地铁）　queue／line（排队）　holiday／vacation（假期）　garden／yard（院子）　chemist's／drugstore（药店）　pavement／sidewalk（人行道）　trousers／pants（裤子）　sweets／candy（糖果）　biscuit／cookie（饼干）　film／movie（电影）　post／mail（邮件）　mobile phone／cell phone（手机）　football／soccer（足球）　boot／trunk（汽车后备箱）　windscreen／windshield（挡风玻璃）　torch／flashlight（手电筒）
+　◆◆ 词汇差异不等于“英式用词才对”：pants 在英式英语里指内裤，trousers 才指长裤；chips 在英式指薯条，美式 potato chips 才是薯片。跨地区交流出现误解时，直接换用双方都懂的词（长裤、薯条）；这一主题词表以英式为主，个别条目已注美式（如 trousers（美 pants）、plough（美 plow）、maize／corn）；阅读英文文献时先确认对方使用的是哪一套体系。
+
+三、语域（register）
+语域指语言随场合、对象、渠道而变化的变体。同一件事在不同语域用词不同：
+　正式／书面：purchase、request、assist、investigate、decline、reside。
+　非正式／口语：buy、ask、help、look into、say no、live。
+　例：“Please purchase the item and request assistance.”（正式）与 “Please buy it and ask for help.”（口语）意思相同，适用场合不同。
+　◆◆ 语域不等于“水平高低”：对熟人说“兹定于”是拿腔作势，对公文写“搞定”是失体。判断语域看三点：对象是谁、场合正式程度、渠道（口头／书面／网络）；常见错误：把正式词用进日常对话（显得生硬），或把口语词写进合同、论文与操作规程（产生歧义与法律风险）。安全、医疗与法律文本应使用规范、明确、可复现的表述，避免俚语与夸张修辞。
+
+
+

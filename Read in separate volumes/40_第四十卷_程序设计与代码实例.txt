@@ -1,0 +1,383 @@
+◈━━━━━━━━━━━━━━━━━━━━━━━━━━◈
+      第四十卷　程序设计与代码实例
+◈━━━━━━━━━━━━━━━━━━━━━━━━━━◈
+
+ ◈ 1. 计算机基础表示
+
+字符编码：ASCII、UTF-8、UTF-16。
+
+整数表示：二进制补码是现代计算机常见的有符号整数表示方法。
+　◆◆ 补码：让正数负数能用同一套加法电路计算，-1 表示为全 1；因此计算机不需要单独的减法器。
+
+浮点数：IEEE 754是常用浮点数标准。
+
+图像：PNG、JPEG、GIF、BMP、TIFF。
+
+音频：WAV、FLAC、MP3、AAC。
+
+视频：MP4、MKV、AVI、WebM。
+
+文档：TXT、PDF、ODT、DOCX、Markdown。
+
+压缩：ZIP、GZIP、7z；归档：TAR（tar.gz 是“归档＋压缩”）。
+
+ ◈ 2. 编程语言分类
+
+机器语言：
+
+处理器直接执行的指令。
+
+汇编语言：机器指令的符号化表示。
+
+C：系统编程、嵌入式与操作系统。
+
+C++：高性能软件、游戏和工程计算。
+
+Rust：内存安全系统编程。
+
+Python：自动化、数据分析、AI和科研。
+　◆◆ 人用来向计算机表达指令的人工语言，如 C、Python；Python 是目前最通用的教学和原型语言。本段只用 Python 3 标准库，任何能运行 Python 3 的设备（电脑、树莓派、甚至手机上的 Python 应用）都能直接执行；range(2, n+1) 生成 2 到 n 的整数序列；Python 的区间左闭右开，所以要写 n+1；csv 写入时 newline=“” 的原因：Windows 文本模式会把换行符 \n 自动改写成 \r\n，而 csv 模块自己又会在每行末尾补换行，两行叠加就出现了空行。这个参数告诉 Python“别多管闲事”。细节虽小，是新手最常踩的坑之一。
+
+Java：企业系统、跨平台应用。
+
+JavaScript：浏览器与服务器端应用。
+　◆◆ JIT 为什么能后来居上：它掌握编译期没有的信息——运行中真实的类型和分支走向，可以按“真相”优化。Java 和现代 JavaScript 引擎靠它获得接近 C 的速度；JavaScript 的特殊地位：它是浏览器唯一能原生执行的语言，因此网页交互几乎离不开它。Node.js 出现后同一门语言也能写服务器，造就了大量全栈开发者。“Java”与“JavaScript”只是名字像，是两种完全不同的语言。
+
+SQL：关系数据库查询与管理。
+　◆◆ SQL 是声明式语言：只写“要什么数据”，不写“怎么一步步去取”。可执行的建表、插入、查询、连接与事务语句；数据库原理（范式、索引、隔离级别）。
+
+Go：网络服务与基础设施。
+
+R：统计分析。
+
+Fortran：科学计算。
+
+Lisp：符号计算与编程语言研究。
+
+Haskell：函数式编程。
+　◆◆ 函数式编程：把计算写成数学函数的组合，尽量避免可变状态与副作用，程序更容易推理、测试与并行。它的“无副作用”是编程意义上的“不改变外部状态”，与药理学的“副作用”不是同一概念，两者不可混为一谈。
+
+Prolog：逻辑编程。
+　◆◆ 逻辑编程：只声明“事实和规则”，由计算机自动推理答案，如家族关系推导。
+
+ ◈ 3. Python基本程序
+
+```python
+print("Hello, world!")
+a = 10
+b = 20
+print(a + b)
+# 预期输出：依次两行 Hello, world! 与 30。
+```
+
+预期输出：第一行 Hello, world!，第二行 30。
+　◆◆ 自检方法：把这一主题每个实例的代码原样存成 .py 文件运行，逐条比对“预期输出”。数值类例子（平方、阶乘、斐波那契、哈希）是校验重点，算错一位就说明代码抄错了。
+
+ ◈ 4. Python函数
+```python
+def square(x):
+    # def 定义函数，return 返回结果。
+    return x * x
+
+def factorial(n):
+    if n < 0:
+        raise ValueError("n must be nonnegative")
+    result = 1
+    for i in range(2, n + 1):
+        result *= i
+    return result
+
+print(square(7))
+print(factorial(5))
+print(factorial(0))
+# 预期输出（三行）：49、120、1。
+```
+
+预期输出：square(7) 为 49；factorial(5) 为 120；factorial(0) 为 1。
+　◆◆ 校验要点：factorial 用 range(2, n+1)，n=0 与 n=1 时循环不执行、结果按定义为 1；写成 range(2, n) 会漏乘 n 本身，是最常见的抄写错误。factorial(-1) 按代码会抛出 ValueError，这是设计好的边界行为，不是故障。
+
+ ◈ 5. Python数据结构
+
+```python
+numbers = [1, 2, 3, 4]
+person = {
+    "name": "Example",
+    "age": 30
+}
+unique_values = {1, 2, 3}
+coordinates = (10, 20)
+
+print(len(numbers), numbers[0], numbers[-1])
+print(person["name"], person["age"])
+print(sorted(unique_values), 2 in unique_values)
+print(coordinates[0] + coordinates[1])
+# 预期输出（四行）：4 1 4 / Example 30 / [1, 2, 3] True / 30。
+```
+
+预期输出：四行依次为 4 1 4、Example 30、[1, 2, 3] True、30。
+　◆◆ 四种容器的区别：列表有序可改、字典按键取值、集合自动去重且无序、元组有序不可改。numbers[-1] 取最后一个元素（Python 允许负下标）；sorted(unique_values) 返回的是列表，所以显示成 [1, 2, 3] 而不是 {1, 2, 3}。
+
+ ◈ 6. Python文件读写
+```python
+with open("data.txt", "w", encoding="utf-8") as f:
+    # with 语句：用完文件自动关闭；w 为写入模式，r 为读取模式。
+    f.write("Knowledge archive\n")
+
+with open("data.txt", "r", encoding="utf-8") as f:
+    content = f.read()
+    print(content)
+# 预期输出：一行 Knowledge archive，后面跟一个空行。
+```
+
+预期输出：屏幕上出现 Knowledge archive，随后是一个空行；data.txt 里应恰好是一行文字加一个换行符。
+　◆◆ 自检要点：“w” 模式会覆盖旧内容，要追加须用 “a”；encoding=“utf-8” 才能正确读写中文；用二进制模式（“rb”）读同一文件时换行符不会被转换，这一点在算哈希时尤其重要。
+
+ ◈ 7. Python JSON（JavaScript 对象表示法）
+
+```python
+import json
+
+data = {
+    "name": "Archive",
+    "version": 1,
+    "items": ["science", "history", "technology"]
+}
+
+encoded = json.dumps(data, ensure_ascii=False)
+# JSON 是一种通用的文本数据格式；dumps 把数据变成文本（便于保存传输），loads 把文本还原为数据；ensure_ascii=False 保证中文正常显示。
+decoded = json.loads(encoded)
+print(encoded)
+print(type(decoded).__name__, decoded == data)
+# 预期输出：第一行 JSON 文本，第二行 dict True。
+```
+
+预期输出：第一行是上面那串 JSON 文本（键的顺序与写入时一致），第二行是 dict True。
+　◆◆ 校验要点：dumps 默认 ensure_ascii=True，会把中文写成 \uXXXX 转义；本例用 ensure_ascii=False 保证中文原样输出。解码后的对象与原字典相等（== 为 True），说明往返没有丢信息；JSON 里的键只能是字符串，Python 字典里的整数键会被转成字符串。
+
+ ◈ 8. Python数据校验
+
+```python
+import hashlib
+
+def sha256_file(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(65536), b""):
+            h.update(chunk)
+    return h.hexdigest()
+
+print(hashlib.sha256(b"abc").hexdigest())
+# 预期输出：ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+```
+
+预期输出：hashlib.sha256(b“abc”).hexdigest 恒为 ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad；空输入的 SHA-256 恒为 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855。
+　◆◆ 这两个值是公开的标准测试向量，任何机器、任何正确的实现都应算出同样的结果，可用来确认本机的哈希实现没有出错；sha256_file(“data.txt”) 的结果取决于文件内容与换行符：按文本模式的写法，Windows会把 \n 写成 \r\n，此时结果为 1b4bd8300e2465447ba5b8b28e1bc533a7bed250ec9f82864713a5f04074d283；若文件内容是 LF 换行的 Knowledge archive\n，结果为 588a3f61e339f571be3914ff2d551ab2b4eef136b082f5a579219388a834f297。哈希对内容极度敏感，这正是它能发现一个比特改动的原因，也是它不能用来比较“内容是否相似”的原因。
+
+ ◈ 9. Python CSV
+
+```python
+import csv
+
+with open("data.csv", "w", newline="", encoding="utf-8") as f:
+    writer = csv.writer(f)
+    writer.writerow(["Name", "Age"])
+    writer.writerow(["Alice", 25])
+    writer.writerow(["Bob", 30])
+# 预期结果：data.csv 恰好三行，内容为 Name,Age / Alice,25 / Bob,30。
+```
+
+预期输出：用文本编辑器打开 data.csv，应看到三行——Name,Age、Alice,25、Bob,30（csv 模块默认以 \r\n 结尾）。
+　◆◆ 自检要点：若每行之间多出一个空行，说明漏写了 newline=“”；若中文乱码，检查 encoding 是否为 utf-8。用 csv.reader 读回，应得到三行、每行两个字段，与写入的列表逐项相等。
+
+ ◈ 10. Python递归
+
+```python
+def fibonacci(n):
+    if n < 0:
+        raise ValueError("n must be nonnegative")
+    if n <= 1:
+        return n
+    return fibonacci(n-1) + fibonacci(n-2)
+
+print(fibonacci(0), fibonacci(1), fibonacci(10))
+# 预期输出（一行）：0 1 55。
+```
+
+预期输出：fibonacci(0) 为 0，fibonacci(1) 为 1，fibonacci(10) 为 55；fibonacci(30) 为 832040。
+　◆◆ 性能边界：递归版算 fibonacci(30) 要调用函数约 269 万次，慢到能明显感觉到；fibonacci(40) 约需 3.3 亿次调用，不应再试。改用记忆化或迭代后，fibonacci(30) 只需几十次运算，结果仍是 832040。
+
+注意：该递归实现会重复计算。
+　◆◆ 递归版斐波那契的问题：算 f(5) 要算 f(4) 和 f(3)，算 f(4) 又要算 f(3)。同一结果被反复重算，n 稍大就极慢；解决办法是缓存已算过的结果（记忆化）。大规模输入应使用迭代或缓存。
+
+ ◈ 11. C语言基本程序
+```c
+#include <stdio.h>
+// #include 引入系统库：stdio.h 提供 printf 等输入输出功能；int main 是程序的入口，return 0 表示正常结束。
+int main(void) {
+    printf("Hello, world!\n");
+    return 0;
+}
+// 编译运行（gcc hello.c -o hello && ./hello），屏幕输出一行：Hello, world!
+```
+
+预期输出：一行 Hello, world!，随后光标回到行首；程序退出码为 0。
+　◆◆ 自检要点：printf 里的 \n 是换行符，漏写会导致输出不换行；return 0 表示正常结束，可在命令行用 echo $?（Windows 用 echo %ERRORLEVEL%）查看退出码，非 0 说明程序没有正常收尾。
+
+ ◈ 12. C语言数组
+```c
+#include <stdio.h>
+
+int main(void) {
+    int numbers[] = {1, 2, 3, 4, 5};
+    for (int i = 0; i < 5; i++) {
+        printf("%d\n", numbers[i]);
+    }
+    return 0;
+}
+// 预期输出：五行，依次为 1、2、3、4、5。
+```
+
+ ◈ 13. 超文本标记语言（HTML）基础
+```html
+<!DOCTYPE html>
+<!-- 超链接可在一处内容中标注“另一处”，把相关知识互相连接起来，形成网状结构；维基百科条目间的蓝色链接就是典型例子。 -->
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<title>Knowledge Archive</title>
+</head>
+<body>
+<h1>Knowledge Archive</h1>
+<p>Information should survive generations.</p>
+</body>
+</html>
+```
+
+预期输出：用浏览器打开该文件，标签页标题显示 Knowledge Archive，页面正文是一个大标题 Knowledge Archive 和一行 Information should survive generations.。
+　◆◆ 自检要点：<meta charset=“UTF-8”> 必须写在 <head> 里，中文才不会乱码；存成 .html 后双击即可查看，不需要服务器；按 Ctrl+U 查看源代码，应与上面逐行一致。
+
+ ◈ 14. 版本控制
+
+Git基础命令（在空目录中用 Git Bash 执行）：
+
+```bash
+git init
+git config user.name "Demo User"
+git config user.email "demo@example.invalid"
+git status
+echo hello > hello.txt
+git add .
+git commit -m "Initial archive"
+git log
+echo change >> hello.txt
+git diff
+git branch
+git checkout -b demo
+```
+
+预期输出：git init 后目录里多出一个隐藏的 .git 子目录；git status 列出尚未跟踪的文件（首次运行会显示 No commits yet）；git add . 之后 status 显示 Changes to be committed；git commit 后 git log 出现一条带作者、日期与提交信息的记录；git diff 显示尚未暂存的改动；git branch 列出本地分支；git checkout 切换分支或恢复文件。
+　◆◆ 自检要点：默认分支名取决于 Git 版本与配置，常见为 main 或 master，不要把某一个当成固定值；git commit 若提示 Please tell me who you are，说明还没配置用户名与邮箱（git config --global user.name 与 user.email）。git diff 没有任何输出，表示工作区与暂存区完全一致。
+
+保存时应同时保存：源代码、依赖说明、运行说明、编译说明、许可证与测试数据。
+　◆◆ 专利是“以公开换保护”：保护期一过，技术进入公有领域，人人可用。专利文献因此是最大的免费技术资料库之一，学会检索专利等于免费读到各公司的研发报告；只存源码不存环境，等于只存乐谱不存乐器调音表：三年后再打开，库版本早已换代，代码可能跑不起来。附一份“用什么版本、怎么装、怎么跑”的说明（README），是软件长期可复现的最低成本做法。
+
+ ◈ 15. 多人协作开发：分支、评审与合并
+
+上面教的 Git 是一个人的用法。多人一起改一份东西时，靠下面这套工作方法：
+
+分支（branch）：每人从主干拉出自己的分支，在分支上改，互不干扰。主干保持稳定可发布，功能完成才合回来。
+
+拉取请求与代码评审（pull request / code review）：合并前把改动贴出来请同事过目。评审看三件事：逻辑对不对、可读不可读、有没有测试。评审的价值不在挑错，而在让至少两个人理解每一段代码。
+　◆◆ 常见错误：把评审当走过场。评审时发现的问题在本地修复只需几分钟，流入线上可能要几个小时，还可能带着用户数据一起出错。
+
+合并冲突解决三步：两方改了同一处时，Git 会标出冲突块（<<<<<<< 你的、======= 分界、>>>>>>> 对方的）。第一步读两边各想表达什么；第二步决定保留哪边或融合；第三步删除冲突标记、测试、提交。
+　◆◆ 最小可验证单元：用两个文本文件模拟——各写一行不同的内容去改同一句话，手动用冲突标记把它们标出来再合并一次。亲手解一次冲突，比读十遍说明都管用；自检标准：冲突解决并提交后，git status 不应再出现 both modified，git diff 里不应再有 <<<<<<<、=======、>>>>>>> 标记，程序应能照常运行——三条都满足才算真的解完。
+
+提交信息规范：写清“改了什么、为什么改”，而不是“update”“fix”。三个月后看历史的人（包括你自己）全靠这几行字。
+
+协作的节奏（敏捷与看板简介）：把大目标拆成可一两周完成的小迭代；每日简短站会同步“昨天做了什么、今天做什么、卡在哪”；看板把任务分为待办、进行、完成三列，让进度透明可见。
+　◆◆ 原则：工具服从流程，流程服从目标。先约定好“怎么一起工作”，再选工具；反过来用工具的默认设置代替约定，冲突会不断。
+
+ ◈ 16. SQL 基础查询、连接与防注入实例
+
+下列语句在 SQLite 3 中可直接执行；MySQL 与 PostgreSQL 的类型名、自增写法与输出分隔符存在差异，实际迁移时应按各自数据库规则核对类型与自增语法。
+
+```sql
+CREATE TABLE books (
+    id      INTEGER PRIMARY KEY,
+    title   TEXT    NOT NULL,
+    author  TEXT    NOT NULL,
+    year    INTEGER
+);
+
+INSERT INTO books (id, title, author, year) VALUES
+    (1, 'Knowledge Archive', 'Anonymous', 2026),
+    (2, 'On Computable Numbers', 'Turing', 1936),
+    (3, 'A Mathematical Theory of Communication', 'Shannon', 1948);
+
+SELECT title, year FROM books WHERE year < 2000 ORDER BY year;
+
+CREATE TABLE loans (
+    book_id  INTEGER REFERENCES books(id),
+    borrower TEXT NOT NULL
+);
+
+INSERT INTO loans (book_id, borrower) VALUES (2, 'Ada'), (3, 'Bob');
+
+SELECT b.title, l.borrower
+FROM books AS b
+JOIN loans AS l ON l.book_id = b.id
+ORDER BY b.id;
+
+BEGIN;
+UPDATE books SET year = 1937 WHERE id = 2;
+COMMIT;
+SELECT year FROM books WHERE id = 2;
+```
+
+预期输出：第一条查询返回两行，On Computable Numbers|1936 与 A Mathematical Theory of Communication|1948；连接查询返回两行，On Computable Numbers|Ada 与 A Mathematical Theory of Communication|Bob；提交后的 SELECT 返回 1937（把 COMMIT 换成 ROLLBACK，则仍返回 1936）。
+　◆◆ 分隔符：sqlite3 命令行默认用竖线 | 分隔各列，MySQL 客户端用制表符，PostgreSQL 用竖线。比对结果时以列值为准，不要把分隔符当成数据的一部分；语法差异：自增主键在 SQLite 写作 INTEGER PRIMARY KEY，MySQL 写作 INT AUTO_INCREMENT，PostgreSQL 写作 SERIAL 或 GENERATED ALWAYS AS IDENTITY；字符串一律用单引号，双引号在标准 SQL 里表示标识符（表名、列名）而不是字符串；JOIN 的含义：连接把两张表按条件拼起来，只保留两边都匹配的行（本例用 INNER JOIN）。books 表里没有被借出的第 1 本书不会出现在结果里；要保留它须改用 LEFT JOIN；安全边界：把用户输入直接拼进 SQL 文本会造成 SQL 注入（例：输入 ' OR '1'='1 可能绕过登录判断）。必须使用参数化查询，例如 cursor.execute("SELECT title FROM books WHERE author = ?", (name,))；参数由驱动负责转义，程序不要自己拼接语句。
+
+ ◈ 17. 其他语言最小示例
+
+JavaScript（Node.js）：
+
+```javascript
+console.log("Hello, world!");
+const nums = [1, 2, 3, 4];
+console.log(nums.reduce((a, b) => a + b, 0));
+```
+
+Go：
+
+```go
+package main
+
+import "fmt"
+
+func main() {
+    fmt.Println("Hello, world!")
+    sum := 0
+    for _, x := range []int{1, 2, 3, 4} {
+        sum += x
+    }
+    fmt.Println(sum)
+}
+```
+
+Rust：
+
+```rust
+fn main() {
+    println!("Hello, world!");
+    let nums = [1, 2, 3, 4];
+    let sum: i32 = nums.iter().sum();
+    println!("{}", sum);
+}
+```
+
+预期输出：三段程序各自输出两行——Hello, world! 与 10。
+　◆◆ 用途：这三门语言各给一个“最小可运行骨架”，用来确认本机工具链可用。JavaScript 用 node 文件名.js 运行；Go 把文件存成 main.go，在该目录执行 go run main.go；Rust 用 rustc main.rs 编译后运行生成的可执行文件；边界：这一主题只为 Python、C、HTML、SQL 提供了完整实例，其余语言在 2 里只作定位说明；需要深入时按各自的官方教程与标准库文档继续。
+
+
+

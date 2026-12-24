@@ -1,0 +1,424 @@
+◈━━━━━━━━━━━━━━━━━━━━━━━━━━◈
+      第八十四卷　词汇对照与翻译
+◈━━━━━━━━━━━━━━━━━━━━━━━━━━◈
+
+ ▍一、数字、时间与度量衡对照
+【基数】1 one　2 two　3 three　4 four　5 five　6 six　7 seven　8 eight　9 nine　10 ten　11 eleven　12 twelve　13 thirteen　14 fourteen　15 fifteen　16 sixteen　17 seventeen　18 eighteen　19 nineteen　20 twenty　30 thirty　40 forty　50 fifty　60 sixty　70 seventy　80 eighty　90 ninety　100 (one) hundred　1,000 (one) thousand　10,000 ten thousand（一万）
+100,000 one hundred thousand（十万）　1,000,000 (one) million（一百万）　10,000,000 ten million（一千万）　100,000,000 one hundred million（一亿）　1,000,000,000 (one) billion（十亿）　0 zero
+重要差异：英语以“千”为分级单位（thousand、million、billion），没有“万”和“亿”这两个专用词。“一万”要说 ten thousand，“一亿”要说 one hundred million。中英数字换算必须先在心中按“万 = ten thousand、亿 = hundred million”折换。
+【序数】第一 first　第二 second　第三 third　第四 fourth　第五 fifth　第八 eighth　第九 ninth　第十二 twelfth　第二十 twentieth　第二十一 twenty-first　第一百 (one) hundredth
+【分数小数百分数】1/2 one half　1/3 one third　2/3 two thirds　1/4 one quarter　3/4 three quarters　0.5 (zero) point five　3.14 three point one four　50% fifty percent
+【运算读法】3+2=5 three plus two equals five　5−2=3 five minus two equals three　4×3=12 four times three equals twelve　12÷3=4 twelve divided by three equals four
+【星期】星期一 Monday　星期二 Tuesday　星期三 Wednesday　星期四 Thursday　星期五 Friday　星期六 Saturday　星期日 Sunday
+【月份】一月 January　二月 February　三月 March　四月 April　五月 May　六月 June　七月 July　八月 August　九月 September　十月 October　十一月 November　十二月 December
+【日期时刻】2026 年 12 月 2 日：December 2nd, 2026（读 December the second, twenty twenty-six）。3:00 three o'clock　3:15 three fifteen（a quarter past three 三点一刻）　3:30 three thirty（half past three 三点半）　3:45 three forty-five（a quarter to four 差一刻四点）　上午 a.m.　下午 p.m.
+【长度】米 metre/meter　厘米 centimetre　毫米 millimetre　公里 kilometre　英寸 inch（2.54 厘米）　英尺 foot（12 英寸 ≈ 30.5 厘米）　码 yard（3 英尺 ≈ 0.914 米）　英里 mile（≈ 1.609 公里）　海里 nautical mile（1.852 公里）
+【重量】克 gram　公斤 kilogram　吨 tonne/metric ton　磅 pound（≈ 0.454 公斤）　盎司 ounce（≈ 28.35 克）
+　◆◆ 盎司分两制：买菜用常衡盎司，买卖黄金白银用金衡盎司。国际金价报的都是金衡盎司。
+
+【体积】升 litre/liter　毫升 millilitre　加仑 gallon（英制 ≈ 4.546 升，美制 ≈ 3.785 升）　品脱 pint　立方米 cubic metre
+【面积】平方米 square metre　公顷 hectare（一万平方米）　英亩 acre（≈ 0.405 公顷）　平方公里 square kilometre
+【温度】摄氏度 degree Celsius（℃）　华氏度 degree Fahrenheit（℉）。换算：℉ = ℃ × 9/5 + 32；℃ = (℉ − 32) × 5/9。水的冰点 0℃ = 32℉，沸点 100℃ = 212℉，人体温 37℃ ≈ 98.6℉。
+　◆◆ 华氏度与摄氏度的换算（美国常用华氏度）：水结冰为 32°F，沸腾为 212°F；英制单位：英美日常使用的英寸、英尺、磅、加仑等单位，与公制并存；读英文技术资料必须会换算；华氏温标的历史定标经历多次调整，不能把不同版本混写为一套：早期曾使用盐水混合物低温点、冰水冰点与人体温度等参考，人体温度在旧标度下约为 96℉，后来标尺调整并以水冰点 32℉、沸点 212℉为常用固定点，此时正常人体温约为 98.6℉。现代科学研究通常使用℃或 K，美国日常生活及部分工程资料仍使用℉。
+
+【时间长度单位】秒 second（s）　分 minute（min，60 秒）　小时 hour（h，60 分）　日 day（d，24 小时）　周 week（7 日）　月 month（28—31 日）　年 year（公历 365 或 366 日；回归年约 365.24 日）　十年 decade　世纪 century（100 年）　千年 millennium（1000 年）。
+【年代与纪元】年代（decade）指“某个世纪的某个十年”，如 1980 年代（the 1980s）；世纪（century）按公元纪年划分：公元 1—100 年为 1 世纪，1901—2000 年为 20 世纪，2001—2100 年为 21 世纪。公元纪年（CE）与公元前（BCE）之间没有“公元 0 年”，公元 1 年的前一年是公元前 1 年。
+　◆◆ 年代与世纪常被写错：1999 年是 20 世纪的最后一年，2000 年仍属 20 世纪，“21 世纪”从 2001 年开始。写“20 世纪 90 年代”比“1990 年代”更不易误读。
+
+【时区】全球划分为 24 个理论时区，每个时区以其中央经线的地方时为区时，相邻时区相差 1 小时。协调世界时（UTC）以本初子午线（0° 经线）附近的格林尼治时间为基准，是国际标准时间基准；北京时间（CST，UTC+8）比 UTC 早 8 小时。
+　◆◆ 时区差换算：UTC 时间 + 时区偏移 = 当地时间。北京 20:00 对应 UTC 12:00；纽约在冬令时为 UTC−5，对应 07:00。不同时区的夏令时起止日期不同，换算前必须确认对方当前是否实行夏令时。
+
+【夏令时】夏令时（daylight saving time，DST）是在夏季把时钟拨快 1 小时、以延长傍晚日照时间的做法。实行夏令时的地区在拨快与拨回的那两天会出现“一天 23 小时”和“一天 25 小时”；跨时区排班、航班时刻表与计算机系统必须显式记录时区与夏令时规则。
+　◆◆ 中国大陆自 1992 年起不再实行夏令时；欧盟与美国、加拿大、澳大利亚部分地区等仍实行，起止日期由各自法规定（如美国为 3 月第二个星期日至 11 月第一个星期日）。夏令时期间时钟拨快 1 小时，时区偏移随之加 1（如纽约 EDT 为 UTC−4）；夏令时节省的能源与带来的效益在各地区研究中结论不一，拨钟还会打断睡眠与作息；本条只给规则，不给“是否应当实行”的结论。
+
+ ▍二、化学元素 118 中英名称对照表（原子序数 中文 符号 英文）
+　1 氢 H hydrogen　2 氦 He helium　3 锂 Li lithium　4 铍 Be beryllium　5 硼 B boron　6 碳 C carbon
+　7 氮 N nitrogen　8 氧 O oxygen　9 氟 F fluorine　10 氖 Ne neon　11 钠 Na sodium　12 镁 Mg magnesium
+　13 铝 Al aluminium（美 aluminum）　14 硅 Si silicon　15 磷 P phosphorus　16 硫 S sulfur　17 氯 Cl chlorine　18 氩 Ar argon
+　19 钾 K potassium　20 钙 Ca calcium　21 钪 Sc scandium　22 钛 Ti titanium　23 钒 V vanadium　24 铬 Cr chromium
+　25 锰 Mn manganese　26 铁 Fe iron　27 钴 Co cobalt　28 镍 Ni nickel　29 铜 Cu copper　30 锌 Zn zinc
+　31 镓 Ga gallium　32 锗 Ge germanium　33 砷 As arsenic　34 硒 Se selenium　35 溴 Br bromine　36 氪 Kr krypton
+　37 铷 Rb rubidium　38 锶 Sr strontium　39 钇 Y yttrium　40 锆 Zr zirconium　41 铌 Nb niobium　42 钼 Mo molybdenum
+　43 锝 Tc technetium　44 钌 Ru ruthenium　45 铑 Rh rhodium　46 钯 Pd palladium　47 银 Ag silver　48 镉 Cd cadmium
+　49 铟 In indium　50 锡 Sn tin　51 锑 Sb antimony　52 碲 Te tellurium　53 碘 I iodine　54 氙 Xe xenon
+　55 铯 Cs caesium（美 cesium）　56 钡 Ba barium　57 镧 La lanthanum　58 铈 Ce cerium　59 镨 Pr praseodymium　60 钕 Nd neodymium
+　61 钷 Pm promethium　62 钐 Sm samarium　63 铕 Eu europium　64 钆 Gd gadolinium　65 铽 Tb terbium　66 镝 Dy dysprosium
+　67 钬 Ho holmium　68 铒 Er erbium　69 铥 Tm thulium　70 镱 Yb ytterbium　71 镥 Lu lutetium　72 铪 Hf hafnium
+　73 钽 Ta tantalum　74 钨 W tungsten　75 铼 Re rhenium　76 锇 Os osmium　77 铱 Ir iridium　78 铂 Pt platinum
+　79 金 Au gold　80 汞 Hg mercury　81 铊 Tl thallium　82 铅 Pb lead　83 铋 Bi bismuth　84 钋 Po polonium
+　85 砹 At astatine　86 氡 Rn radon　87 钫 Fr francium　88 镭 Ra radium　89 锕 Ac actinium　90 钍 Th thorium
+　91 镤 Pa protactinium　92 铀 U uranium　93 镎 Np neptunium　94 钚 Pu plutonium　95 镅 Am americium　96 锔 Cm curium
+　97 锫 Bk berkelium　98 锎 Cf californium　99 锿 Es einsteinium　100 镄 Fm fermium　101 钔 Md mendelevium　102 锘 No nobelium
+　103 铹 Lr lawrencium　104 𬬻 Rf rutherfordium　105 𬭊 Db dubnium　106 𬭳 Sg seaborgium　107 𬭛 Bh bohrium　108 𬭶 Hs hassium
+　109 鿏 Mt meitnerium　110 𫟼 Ds darmstadtium　111 𬬭 Rg roentgenium　112 鿔 Cn copernicium　113 鉨 Nh nihonium　114 𫓧 Fl flerovium
+　115 镆 Mc moscovium　116 鉝 Lv livermorium　117 鿬 Ts tennessine　118 鿫 Og oganesson
+符号与名称不一致的原因：Fe（铁，来自拉丁语 ferrum）、Cu（铜，cuprum）、Ag（银，argentum）、Au（金，aurum）、Hg（汞，hydrargyrum，意为“水银”）、K（钾，kalium）、Na（钠，natrium）、Pb（铅，plumbum）、Sn（锡，stannum）、Sb（锑，stibium）、W（钨，wolfram）。这 11 个元素的符号取自拉丁语或德语旧名，是化学史上沿用至今的遗产。
+　◆◆ 元素符号：国际通用的元素缩写，多取英文名首字母加次字母；符号与英文名对不上时，多半是拉丁语旧名（如 Fe、Au）；词源记忆：元素英文名多含词源信息。hydrogen＝“产生水的”，oxygen＝“产生酸的”（拉瓦锡的误判），helium 因最先在太阳光谱中发现而以太阳神 helios 命名。
+
+ ▍三、学科术语中英对照
+【数学】
+　数学 mathematics　数 number　整数 integer　分数 fraction　小数 decimal　百分数 percentage
+　◆◆ 有理数是能表示为两个整数之比的数，且分母不得为 0，如 3/4、-2/5、7（=7/1）。直观来源是“平均分不完”：3 米绳子平分给 4 人，每人得 3/4 米。所有有限小数和循环小数也都是有理数（如 0.5=1/2、0.333…=1/3）。
+
+　正数 positive　负数 negative　奇数 odd number　偶数 even number　质数 prime　合数 composite
+　有理数 rational　无理数 irrational　实数 real number　虚数 imaginary　复数 complex number
+　◆◆ 无理数例解：√2、π 都是无理数，小数部分无限且不循环，永远写不完。
+
+　加 addition　减 subtraction　乘 multiplication　除 division　和 sum　差 difference　积 product
+　商 quotient　余数 remainder　幂 power　平方 square　立方 cube　平方根 square root
+　指数 exponent　对数 logarithm　方程 equation　未知数 unknown　系数 coefficient　常数 constant
+　变量 variable　函数 function　图像 graph　坐标 coordinate　原点 origin　轴 axis　斜率 slope
+　点 point　直线 line　线段 segment　射线 ray　角 angle　锐角 acute　直角 right angle　钝角 obtuse
+　度 degree　弧度 radian　三角形 triangle　正方形 square　长方形 rectangle　平行四边形 parallelogram
+　梯形 trapezoid　菱形 rhombus　多边形 polygon　圆 circle　半径 radius　直径 diameter
+　圆周 circumference　面积 area　周长 perimeter　体积 volume　表面积 surface area　球 sphere
+　圆柱 cylinder　圆锥 cone　棱柱 prism　棱锥 pyramid　平行 parallel　垂直 perpendicular
+　相似 similar　全等 congruent　对称 symmetry　定理 theorem　公理 axiom　证明 proof
+　概率 probability　统计 statistics　平均数 mean　中位数 median　众数 mode　标准差 standard deviation
+　排列 permutation　组合 combination　微积分 calculus　导数 derivative　积分 integral　极限 limit
+　无穷 infinity　向量 vector　矩阵 matrix　集合 set　交集 intersection　并集 union
+　数列 sequence　级数 series　算法 algorithm　二进制 binary　十进制 decimal system　十六进制 hexadecimal
+【物理】
+　物理学 physics　力 force　质量 mass　重量 weight　重力 gravity　摩擦力 friction　弹力 elastic force
+　压强 pressure　浮力 buoyancy　密度 density　速度 velocity　加速度 acceleration　位移 displacement
+　惯性 inertia　动量 momentum　能量 energy　动能 kinetic energy　势能 potential energy　功 work
+　功率 power　机械能 mechanical energy　热 heat　温度 temperature　热量 heat quantity　比热 specific heat
+　熔点 melting point　沸点 boiling point　蒸发 evaporation　凝结 condensation　光 light　反射 reflection
+　折射 refraction　透镜 lens　焦点 focus　焦距 focal length　波长 wavelength　频率 frequency　波 wave
+　声 sound　音调 pitch　回声 echo　电荷 charge　电流 current　电压 voltage　电阻 resistance
+　电路 circuit　串联 series　并联 parallel　导体 conductor　绝缘体 insulator　半导体 semiconductor
+　磁场 magnetic field　磁极 magnetic pole　电磁铁 electromagnet　电磁感应 electromagnetic induction
+　原子 atom　原子核 nucleus　电子 electron　质子 proton　中子 neutron　分子 molecule　离子 ion
+　放射性 radioactivity　半衰期 half-life　核裂变 fission　核聚变 fusion　真空 vacuum　大气压 atmospheric pressure
+【化学】
+　化学 chemistry　元素 element　原子量 atomic weight　分子式 molecular formula　化学式 chemical formula
+　化学反应 chemical reaction　反应物 reactant　生成物 product　催化剂 catalyst　氧化 oxidation
+　还原 reduction　化合 combination　分解 decomposition　置换 displacement　复分解 double displacement
+　燃烧 combustion　酸 acid　碱 base/alkali　盐 salt　氧化物 oxide　氢氧化物 hydroxide
+　溶液 solution　溶剂 solvent　溶质 solute　浓度 concentration　饱和 saturated　溶解 dissolve
+　沉淀 precipitate　结晶 crystal　蒸馏 distillation　过滤 filtration　电解 electrolysis　电极 electrode
+　阳极 anode　阴极 cathode　电池 battery　腐蚀 corrosion　合金 alloy　金属 metal　非金属 nonmetal
+　惰性气体 noble gas　有机物 organic compound　无机物 inorganic compound　烃 hydrocarbon　醇 alcohol
+　聚合物 polymer　塑料 plastic　橡胶 rubber　肥料 fertilizer　炸药 explosive　指示剂 indicator
+【生物】
+　生物学 biology　细胞 cell　细胞膜 cell membrane　细胞核 nucleus　染色体 chromosome　基因 gene
+　遗传 heredity　变异 variation　进化 evolution　自然选择 natural selection　物种 species
+　界 kingdom　门 phylum　纲 class　目 order　科 family　属 genus　种 species
+　植物 plant　动物 animal　真菌 fungus　细菌 bacterium　病毒 virus　微生物 microorganism
+　光合作用 photosynthesis　呼吸作用 respiration　消化 digestion　循环 circulation　排泄 excretion
+　神经 nerve　激素 hormone　免疫 immunity　繁殖 reproduction　受精 fertilization　胚胎 embryo
+　组织 tissue　器官 organ　生态学 ecology　生态系统 ecosystem　食物链 food chain　栖息地 habitat
+　种群 population　群落 community　蛋白质 protein　酶 enzyme　氨基酸 amino acid　核酸 nucleic acid
+　维生素 vitamin　碳水化合物 carbohydrate　脂肪 lipid　叶绿素 chlorophyll　细胞呼吸 cellular respiration
+【医学】
+　医学 medicine　解剖学 anatomy　生理学 physiology　病理学 pathology　诊断 diagnosis　症状 symptom
+　发热 fever　炎症 inflammation　感染 infection　传染病 infectious disease　流行病 epidemic
+　免疫 immunity　疫苗 vaccine　抗体 antibody　抗原 antigen　寄生虫 parasite　过敏 allergy
+　休克 shock　出血 bleeding　贫血 anaemia　骨折 fracture　脱臼 dislocation　扭伤 sprain
+　烧伤 burn　烫伤 scald　冻伤 frostbite　中毒 poisoning　创伤 wound　溃疡 ulcer　肿瘤 tumour
+　癌 cancer　糖尿病 diabetes　高血压 hypertension　心脏病 heart disease　中风 stroke　肺炎 pneumonia
+　肺结核 tuberculosis　霍乱 cholera　伤寒 typhoid　痢疾 dysentery　疟疾 malaria　麻疹 measles
+　天花 smallpox　流感 influenza　肝炎 hepatitis　阑尾炎 appendicitis　头痛 headache　咳嗽 cough
+　呕吐 vomiting　腹泻 diarrhoea　便秘 constipation　脱水 dehydration　营养不良 malnutrition
+　急救 first aid　脉搏 pulse　血压 blood pressure　体温 body temperature　心率 heart rate
+　手术 surgery　麻醉 anaesthesia　缝合 suture　绷带 bandage　消毒剂 disinfectant　抗生素 antibiotic
+　青霉素 penicillin　止痛药 analgesic　剂量 dose　处方 prescription　注射 injection　口服 oral
+　输液 infusion　输血 blood transfusion　血型 blood type　妊娠 pregnancy　分娩 childbirth
+　新生儿 newborn　哺乳 breastfeeding　康复 rehabilitation　检疫 quarantine　隔离 isolation
+【天文】
+　天文学 astronomy　宇宙 universe　银河 Milky Way　星系 galaxy　恒星 star　行星 planet　卫星 satellite
+　彗星 comet　小行星 asteroid　流星 meteor　陨石 meteorite　太阳 the Sun　地球 the Earth　月球 the Moon
+　水星 Mercury　金星 Venus　火星 Mars　木星 Jupiter　土星 Saturn　天王星 Uranus　海王星 Neptune
+　轨道 orbit　自转 rotation　公转 revolution　日食 solar eclipse　月食 lunar eclipse　光年 light-year
+　黄道 ecliptic　赤道 equator　黑洞 black hole　星云 nebula　超新星 supernova　望远镜 telescope
+【地理与地质】
+　地理 geography　地质学 geology　地图 map　经度 longitude　纬度 latitude　海拔 altitude
+　洲 continent　洋 ocean　海 sea　海湾 gulf　海峡 strait　岛 island　半岛 peninsula　海岸 coast
+　平原 plain　高原 plateau　山脉 mountain range　峰 peak　谷 valley　盆地 basin　沙漠 desert
+　草原 grassland　森林 forest　河 river　支流 tributary　三角洲 delta　湖 lake　瀑布 waterfall
+　冰川 glacier　气候 climate　降水 precipitation　湿度 humidity　季风 monsoon　台风 typhoon
+　地震 earthquake　火山 volcano　海啸 tsunami　洪水 flood　干旱 drought　岩石 rock　矿物 mineral
+　土壤 soil　化石 fossil　侵蚀 erosion　沉积 sediment　断层 fault　板块 plate　岩浆 magma
+【农业】
+　农业 agriculture　作物 crop　谷物 grain　水稻 rice　小麦 wheat　玉米 maize/corn　大豆 soybean
+　棉花 cotton　蔬菜 vegetable　水果 fruit　种子 seed　播种 sowing　育苗 seedling raising
+　插秧 transplanting　施肥 fertilizing　灌溉 irrigation　排水 drainage　除草 weeding　害虫 pest
+　农药 pesticide　收获 harvest　产量 yield　肥力 fertility　轮作 crop rotation　温室 greenhouse
+　畜牧业 animal husbandry　饲料 feed　牧场 pasture　品种 variety　嫁接 grafting　堆肥 compost
+【工程与机械电气】
+　工程 engineering　机械 machine　发动机 engine　内燃机 internal combustion engine　蒸汽机 steam engine
+　锅炉 boiler　气缸 cylinder　活塞 piston　曲轴 crankshaft　齿轮 gear　轴承 bearing　轴 shaft
+　皮带 belt　链条 chain　弹簧 spring　杠杆 lever　滑轮 pulley　楔 wedge　螺丝 screw　螺栓 bolt
+　螺母 nut　铆钉 rivet　焊接 welding　铸造 casting　锻造 forging　车床 lathe　钻床 drilling machine
+　铣床 milling machine　钳子 pliers　扳手 wrench　螺丝刀 screwdriver　锯 saw　锉 file　凿 chisel
+　砧 anvil　公差 tolerance　精度 precision　强度 strength　硬度 hardness　韧性 toughness　疲劳 fatigue
+　磨损 wear　润滑 lubrication　发电机 generator　电动机 motor　变压器 transformer　电线 wire
+　电缆 cable　开关 switch　保险丝 fuse　电阻器 resistor　电容器 capacitor　线圈 coil　收音机 radio
+　电话 telephone　计算机 computer　程序 program　数据 data　存储器 memory　磁盘 disk　键盘 keyboard
+　屏幕 screen　通信 communication　天线 antenna　信号 signal　频率 frequency　雷达 radar
+　◆◆ 词频表：按单词在真实语料中出现次数由多到少排的词表；频率排序的实用性在于“先学最划算的”。
+
+【军事】
+　军事 military　战略 strategy　战术 tactics　武器 weapon　剑 sword　矛 spear　盾 shield　弓 bow
+　箭 arrow　盔甲 armour　枪 gun/rifle　炮 cannon/artillery　火药 gunpowder　炸药 explosive　弹药 ammunition
+　防御 defence　进攻 offence　包围 siege　伏击 ambush　侦察 reconnaissance　要塞 fortress　壕沟 trench
+【社会·经济·法律】
+　社会 society　文化 culture　文明 civilization　国家 state　政府 government　宪法 constitution
+　法律 law　权利 right　义务 duty/obligation　自由 freedom　平等 equality　民主 democracy
+　共和 republic　君主制 monarchy　独裁 dictatorship　议会 parliament　选举 election　投票 vote
+　政党 party　法院 court　法官 judge　律师 lawyer　警察 police　监狱 prison　税 tax　海关 customs
+　经济 economy　市场 market　贸易 trade　货币 currency　银行 bank　利率 interest rate　价格 price
+　价值 value　资本 capital　劳动 labour　工资 wage　利润 profit　公司 company　合同 contract
+　财产 property　债务 debt　保险 insurance　工业 industry　商业 commerce　教育 education
+　大学 university　科学 science　技术 technology　宗教 religion　哲学 philosophy　历史 history
+　语言 language　文学 literature　艺术 art　人口 population　城市 city　乡村 village
+
+ ▍四、分类日常词汇（高频 860 词之外的专业与场景补充）
+【颜色·形状·方位】
+　颜色 colour　红 red　橙 orange　黄 yellow　绿 green　青 cyan　蓝 blue　紫 purple　粉红 pink　棕 brown
+　形状 shape　长方形 rectangle　椭圆 ellipse
+　圆柱体 cylinder　圆锥体 cone　直线 straight　弯曲 curved/bent　尖 pointed
+　东 east　南 south　西 west　北 north　东南 southeast　东北 northeast　西南 southwest　西北 northwest
+　下 down　前 front　内 inside　外 outside
+　旁边 beside　附近 nearby　对面 opposite　方向 direction
+【家庭·人物·职业】
+　祖父 grandfather　祖母 grandmother　父亲 father　母亲 mother　叔叔/舅舅 uncle　姑姨 aunt
+　兄弟 brother　姐妹 sister　堂表亲 cousin　女儿 daughter　孙子 grandson　孙女 granddaughter
+　丈夫 husband　婴儿 baby　儿童 child　青少年 teenager　成人 adult　老人 the elderly
+　邻居 neighbour　客人 guest　陌生人 stranger　国王 king　王后 queen　王子 prince　公主 princess
+　皇帝 emperor　农民 farmer　工人 worker　商人 merchant　工匠 craftsman　木匠 carpenter
+　铁匠 blacksmith　石匠 mason　裁缝 tailor　鞋匠 shoemaker　渔夫 fisherman　猎人 hunter　牧人 shepherd
+　厨师 cook　仆人 servant　将军 general　水手 sailor　司机 driver　飞行员 pilot
+　作家 writer　画家 painter　音乐家 musician　演员 actor
+　工程师 engineer　发明家 inventor　牧师 priest　僧人 monk　乞丐 beggar　小偷 thief
+【食品·饮料】
+　早餐 breakfast　午餐 lunch　晚餐 dinner/supper　粥 porridge/congee　面条 noodles　馒头 steamed bun
+　饺子 dumpling　面包 bread　蛋糕 cake　饼干 biscuit　糖果 candy/sweets　蜂蜜 honey　果酱 jam
+　白菜 cabbage　萝卜 radish　胡萝卜 carrot　洋葱 onion　大蒜 garlic　姜 ginger　辣椒 chilli
+　番茄 tomato　黄瓜 cucumber　南瓜 pumpkin　茄子 eggplant/aubergine　豆 bean　蘑菇 mushroom
+　苹果 apple　梨 pear　桃 peach　李 plum　杏 apricot　葡萄 grape　香蕉 banana　橙 orange　柠檬 lemon
+　西瓜 watermelon　瓜 melon　浆果 berry　坚果 nut　核桃 walnut　花生 peanut　栗子 chestnut
+　猪肉 pork　牛肉 beef　羊肉 mutton　鸡肉 chicken　鸭肉 duck　鹅 goose　虾 shrimp　蟹 crab　贝 shellfish
+　豆腐 tofu　醋 vinegar　酱油 soy sauce　酱 paste/sauce　酒 wine/alcohol　啤酒 beer
+　咖啡 coffee　可可 cocoa　冰 ice　熟食 cooked food　生食 raw food
+【衣物布料】
+　衣服 clothes　外套 coat/jacket　袍 robe/gown　裤 trousers（美 pants）　裙 skirt　内衣 underwear
+　袜 socks　鞋 shoes　靴 boots　帽 hat/cap　围巾 scarf　手套 gloves　腰带 belt　纽扣 button
+　口袋 pocket　衣领 collar　袖子 sleeve　棉花 cotton　麻 linen/flax　丝 silk　羊毛 wool　皮革 leather
+　布 cloth/fabric　染料 dye　图案 pattern　补丁 patch
+【家居用品】
+　家具 furniture　柜 cabinet/cupboard　架 shelf　凳 stool　垫 cushion　毯 blanket　被 quilt　枕 pillow
+　席 mat　帘 curtain　镜 mirror　梳子 comb　刷子 brush　肥皂 soap　毛巾 towel　桶 bucket　盆 basin
+　水壶 kettle　灶 stove　柴火 firewood　蜡烛 candle　灯 lamp　火钳 tongs　扫帚 broom　拖把 mop
+　厕所 toilet/latrine　烟囱 chimney　楼梯 stairs　阳台 balcony　篱笆 fence　院子 yard　大门 gate
+【建筑建材】
+　墙 wall　梁 beam　柱 pillar/column　屋顶 roof　地基 foundation　砖 brick　瓦 tile
+　木材 timber/lumber　竹 bamboo　泥 mud　石灰 lime　水泥 cement　沙 sand　砾石 gravel　玻璃 glass
+　铁 iron　钢 steel　钉 nail　漆 paint/varnish　胶 glue　绳 rope　茅草 thatch　灰浆 mortar
+【交通】
+　交通 traffic　小径 path　桥 bridge　渡口 ferry　码头 dock/harbour　车站 station
+　大车 cart　马车 carriage　自行车 bicycle　船 boat/ship　帆 sail　桨 oar　舵 rudder　锚 anchor
+　筏 raft　雪橇 sled/sledge　担架 stretcher　背包 backpack　行李 luggage　指南针 compass　旅程 journey
+【工具器械】
+　刀 knife　斧 axe　锤 hammer　凿 chisel　钻 drill　锥子 awl　刨子 plane
+　钳 pliers　剪刀 scissors　镊子 tweezers　针 needle　线 thread　锄 hoe　锹 spade/shovel　镐 pickaxe
+　镰刀 sickle　大镰 scythe　耙 rake　叉 fork　犁 plough（美 plow）　磨盘 millstone　碾 roller　筛 sieve
+　尺 ruler　研钵 mortar　杵 pestle　风箱 bellows　熔炉 furnace　窑 kiln　模具 mould
+【常用动词补充（与 850 词表少量重叠）】
+　接受 accept　属于 belong
+　借入 borrow　收集 collect
+　煮 cook　抄写 copy　跨过 cross
+　发展 develop　做梦 dream
+　进入 enter　失败 fail　喂养 feed　完成 finish
+　原谅 forgive　猜 guess　引导 guide　恨 hate
+　增加 increase　邀请 invite　踢 kick　敲 knock
+　借出 lend　听 listen　装载 load
+　服从 obey　观察 observe　种植 plant
+　赞美 praise　祈祷 pray　按压 press
+　惩罚 punish
+　修理 repair　重复 repeat
+　骑 ride　上升 rise　滚动 roll　搜寻 search
+　摇动 shake　偷 steal
+　成功 succeed
+　感谢 thank
+　警告 warn　穿 wear　担心 worry
+【常用形容词补充】
+　缺席的 absent　活跃的 active　古代的 ancient　宽阔的 broad　忙碌的 busy
+　仔细的 careful　便宜的 cheap　舒适的 comfortable
+　好奇的 curious　深的 deep　直接的 direct　确切的 exact
+　优秀的 excellent　著名的 famous　快的 fast　肥沃的 fertile　坚固的 firm　平的 flat　新鲜的 fresh
+　温柔的 gentle　高兴的 glad　健康的 healthy　巨大的 huge　饥饿的 hungry
+　懒惰的 lazy　明亮的 bright　响亮的 loud　幸运的 lucky　主要的 main　温和的 mild
+　整洁的 neat　吵闹的 noisy　正常的 normal　明显的 obvious　朴素的 plain
+　愉快的 pleasant　有礼貌的 polite　珍贵的 precious　纯的 pure　安静的 quiet
+　迅速的 rapid　稀有的 rare　定期的 regular　粗糙的 rough　神圣的 sacred/holy
+　锋利的 sharp　光滑的 smooth　稳定的 steady　陡的 steep　奇怪的 strange　突然的 sudden
+　紧的 tight　微小的 tiny　广阔的 vast　野生的 wild　值得的 worth
+【副词·连词·介词补充】
+　在……后 behind
+　在……旁 beside
+　几乎不 hardly
+　然而 however　确实 indeed　代替 instead　近来 lately　同时 meanwhile　此外 moreover
+　将近 nearly　两者都不 neither　否则 otherwise　也许 perhaps　很可能 probably　宁可 rather
+　很少 seldom　很快 soon　因此 therefore　如此 thus
+　别处 elsewhere　立刻 immediately
+　◆◆ 小词典的用法：按主题成批记忆（一天一个主题），比按字母表背单词效率高得多；需要查生词时，先按主题定位，再凭词形去英文文献中对照确认。
+
+ ▍五、词源与命名：名字从哪里来、怎么取
+
+词源的价值：一个词的来历是记忆钩子和辨义工具。知道“计算机”由“计算”+“机器”复合而来、“激光”由“受激辐射的光放大”缩略而来，就同时记住了它的原理线索。
+　◆◆ 词源不等于今义：“算术”的算原指算筹，今天已无人用筹。词源告诉你词的历史，不规定词的现在——拿古代含义纠正现代用法，是词源谬误。
+
+追溯词源的方法：查词源词典或权威辞书的词源条目；警惕“民间词源”（听起来合理但无证据的附会故事）；多语言比对常能发现共同来源。
+
+分类命名（以生物双名法为代表）：种名由属名与种加词构成，并采用拉丁化形式；相应命名法规以每个分类群具有有效、可识别的名称为目标，借助优先律、模式标本与异名处理解决历史遗留。文献中仍可能出现异名和被修订的分类，不能把任何历史名称都理解为“国际唯一且永不变更”。
+　◆◆ 俗名便于日常交流，但常有地方性与同名异物；学名便于跨语言检索与追溯，仍需记录所采用的分类系统和名称状态。
+
+商标与产品命名：显著性（与众不同并评估可注册性）；易读易记（长度与音节按品类、语言和传播渠道测试，不设“两三个字最好”的统一规则）；不误导（不暗示虚假功能）；跨语言检查（在主要市场语言里没有不当谐音或含义）。
+　◆◆ 常见错误：先有名字后做检查。在目标语言里闹笑话的品牌名屡见不鲜——命名定稿前，让母语者读一遍是成本最低的保险。
+
+术语命名：单义（一个术语一个含义）、系统（同一体系内命名规则一致）、可扩展（留出加入新成员的余地）。现有材料的卷、节标题、◈、◆◆ 就是一套术语式命名：结构稳定，读者可以按名索位。
+　◆◆ 最小可验证单元：挑你身边三样东西（如桌子、笔、手机），分别写下它的学名或正式名、俗名、英文名，再查其中一个词的词源。你会立刻感到“名字背后有一张地图”。
+
+ ▍六、翻译与编码
+　◆◆ 回译校验法：把译文再翻回原文语言，对比差异，能发现理解偏差和漏译。重要文件（合同、药品说明）常用此法验证翻译质量。
+
+ ◈ 1. 基础翻译方法
+
+先识别原文结构。识别关键词。分析上下文。区分字面义与引申义。保留专有名词。记录无法确定的表达。进行反向校验。
+　◆◆ 直译与意译不是按“科技法律／文学宣传”机械二分：应按文本功能、读者、术语体系与法律效力选择。术语、专名、数字和单位须逐项核对；法律文本还要考虑制度概念的功能对等，文学与品牌文本可在保留识别信息的同时重写修辞。底线是准确、通顺并说明无法等值之处，回译只能辅助发现问题，不能单独证明译文无误。
+
+一、术语翻译规范
+术语翻译优先采用已公布的规范译名：全国科学技术名词审定委员会审定的名词、国家标准与行业标准中的术语、权威辞书的通行译名。新术语按“单义、系统、可扩展”原则定名：一个术语只对应一个译名，同一体系内命名规则一致，为后续新增成员留出余地。
+译名确定后应记入术语表（术语、原文、定义、来源、状态），并在全文统一；同一概念存在多个历史译名时，保留原译名并注明，如“以太／乙太”“维他命／维生素”。
+　◆◆ 术语不是普通词汇，不能因“读起来顺”就改译。例如“随机”（random）与“任意”（arbitrary）含义不同，混译会让概率论与算法描述失真。遇到无规范译名的新术语，先查该学科的权威期刊与标准，再定名并标注来源。
+
+二、人名地名译名规则
+人名、地名一般采用音译，遵循“名从主人、约定俗成”两条原则：已有通行译名的（牛顿 Newton、伦敦 London、纽约 New York）不再改动；已有多个译名的，以权威工具书与官方公布为准。
+外国人名按新华社《世界人名翻译大辞典》等工具书的译名表用字，同一语种的人名用字保持一致；地名参照《世界地名翻译大辞典》与各国官方公布的中文名。
+　◆◆ 音译用字要区分语种：俄语人名的“斯基／斯卡娅”、阿拉伯语人名的“本／伊本”、日语人名的“太郎／子”等都有相对固定的用字，不能按英语习惯统一转写；港澳台与海外华人社区的既有译名属于约定俗成，不按音译表重译。涉及民族、宗教与历史人物时，还应尊重其本族语读音与官方译名。
+
+三、增词、减词与语序调整
+增词：英语重形合，靠连词与关系词把结构显性连接；汉语重意合，常省略。翻译时常需补出英语中省略的主语、宾语、比较对象或逻辑关系（The harder you work, the more you get. → 你越努力，得到的就越多）。
+减词：英语的冠词、形式主语、引导词（it、there）在汉语中多不译；重复的物主代词与关系代词可省（He put his hands in his pockets. → 他把手插进口袋）。
+语序调整：英语的定语从句、状语从句、分词短语译成汉语时常需前置或拆句；汉语按“时间—地点—方式—动作”排列，英语常把方式状语放在动词后。
+　◆◆ 增词减词的判断标准是“信息是否完整、读起来是否像中文”，不是逐词对应。减词不能减掉信息（否定词、限定词、程度副词不可省），增词不能凭空添加原文没有的意思。
+
+四、常见误译类型
+1. 望文生义：把惯用语按字面拆解（a piece of cake 是“小菜一碟”而不是“一块蛋糕”；dog days 指盛夏酷暑期而不是“狗的日子”）。
+2. 混淆近义词：把 must（必须）译成 should（应该），把 expect（预计）译成 hope（希望），改变义务或概率强度。
+3. 否定与范围错位：英语否定常随动词走（I don't think he is right 译为“我认为他不对”）；全部否定与部分否定（all…not 可能是“并非全部”）不能按字面处理。
+4. 数词与单位错误：million／billion 与“万／亿”换算错位；单位省略或换算错误。
+5. 时态与情态漏译：把虚拟语气与可能性（may／might／could）一律译成确定语气。
+6. 术语与专名不统一：同一概念在文中出现两种译名，或人名地名与权威译名不一致。
+7. 语域失当：把口语词译进合同与说明书，或把公文用语译进广告。
+　◆◆ 误译类型清单的用途是交稿前自查：逐条对照检查，比事后通读更容易发现问题。涉及法律、医学、药品说明与安全的文本，译文须由具备相应资质的人员复核；回译只能辅助发现问题，不能单独作为译文无误的证据。
+
+ ◈ 2. UTF-8
+
+UTF-8是Unicode字符编码的一种实现方式。
+　◆◆ Unicode给全世界每个字符一个唯一编号（如“中”=U+4E2D）；UTF-8是把这些编号存成字节的具体方案：英文占1字节、中文占3字节。它让同一份文件能混排全球文字而不乱码。
+
+特点：ASCII兼容。可变长度编码。支持全球多种文字。便于网络和文本交换。
+
+UTF-8不等于Unicode本身。
+　◆◆ Unicode是“字符编号表”，UTF-8是“编号的存储格式”（还有UTF-16、UTF-32等格式）。文件出现乱码，多数时候是用错了编码格式读取；字符是可书写单位，码位是 Unicode 编号，编码规定编号如何变成字节，乱码则常由读写编码不一致造成；还须掌握平面、代理对、规范化、BOM、换行符与中文编码排查。
+
+一、Unicode 码位与平面
+Unicode 给每个字符一个码位（code point），写成 U+十六进制数，如“中”= U+4E2D、“A”= U+0041。码位空间为 U+0000—U+10FFFF，共 1,114,112 个码位（17 个平面 × 65,536）；其中含代理区、私用区与保留区，实际已分配的字符数远少于该上限。
+平面（plane）：第 0 平面为基本多文种平面（BMP，U+0000—U+FFFF），容纳绝大多数常用字符；第 1 平面为辅助多文种平面（SMP，U+10000—U+1FFFF），包含表情符号、古代文字与音乐符号等；第 2 平面为辅助表意文字平面（SIP，U+20000—U+2FFFF），用于扩展汉字；第 3—13 平面多为保留区；第 14 平面为辅助专用平面；第 15、16 平面为私用区。
+　◆◆ “Unicode 有 17 个平面”是码位空间的划分，不是“有 17 套字符”。常用汉字与英文字母都在 BMP；生僻汉字与表情符号多在 SMP／SIP，超出 BMP 的字符在 UTF-16 中必须用代理对表示。
+
+二、UTF-8、UTF-16、UTF-32
+UTF-8：变长，按码位大小用 1—4 个字节。U+0000—U+007F 用 1 字节（与 ASCII 完全一致）；U+0080—U+07FF 用 2 字节；U+0800—U+FFFF 用 3 字节；U+10000—U+10FFFF 用 4 字节。优点是 ASCII 兼容、英文文件体积小，是网络与文本交换的事实标准。
+UTF-16：以 16 位码元为单位。BMP 内的字符用 1 个码元；BMP 之外的字符用一对代理码元（surrogate pair）表示：高代理 U+D800—U+DBFF，低代理 U+DC00—U+DFFF。例如 U+1F600 的 UTF-16 编码为 D83D DE00。
+UTF-32：每个码位固定用 4 字节，编码简单、便于按码位索引，但体积大且与 ASCII 不兼容，实际使用较少。
+　◆◆ 代理对只出现在 UTF-16 中；UTF-8 与 UTF-32 不使用代理对。U+D800—U+DFFF 是保留的代理区，不对应任何字符，因此不能单独出现在合法文本里；常见错误：按字节或按码元切片。把 UTF-8 字符串按字节截断可能切在多字节字符中间，产生乱码；把 UTF-16 字符串按码元截断可能把代理对切成两半。处理文本前先解码成码位序列，再按字符操作。
+
+三、组合字符与规范化
+一个“看起来是一个字符”的字形，可能由多个码位组成：基字符 + 组合用符号（combining mark）。例如 é 可以写成 U+00E9（预组合），也可以写成 U+0065（e）+ U+0301（组合尖音符）。两者显示相同，但码位序列不同，直接比较字符串会判为不相等。
+规范化（normalization）把同一字形的不同表示统一为标准序列：
+　NFC：以预组合字符为主（e + 组合尖音符 → é）。
+　NFD：以基字符 + 组合符号为主（é → e + 组合尖音符）。
+　NFKC：在 NFC 基础上再做兼容分解与合成（把全角字母“Ａ”转成半角“A”，把兼容字符拆开）。
+　NFKD：在 NFD 基础上做兼容分解。
+　◆◆ 排序、去重、比对与检索前必须先统一规范化形式，否则“看起来一样”的两个词会被当成不同词。NFC 适合一般文本交换与存储；NFD 适合需要逐码位处理的分析；NFKC／NFKD 会改变字形语义（把“１”变成“1”、把“㎡”拆成“m2”），用于检索与匹配时须谨慎，不能默认用来替换原文；规范化不等于“变成正确写法”：NFKC 会把上标“²”变成“2”，在数学式与化学式中会改变含义。
+
+四、BOM 与换行符
+BOM（byte order mark，字节序标记）是文件开头用于标识编码与字节序的字节序列。UTF-8 的 BOM 为 EF BB BF（U+FEFF）；UTF-16 的 BOM 为 FE FF（大端）或 FF FE（小端）。UTF-8 的 BOM 可以省略，Windows 记事本等程序常自动添加；部分程序把 BOM 当作正文的一部分，导致首行多出不可见字符。
+换行符：Windows 使用 CRLF（回车加换行），Unix／Linux／macOS 使用 LF（换行），经典 Mac OS 使用 CR（回车）。混用会出现“整段显示成一行”或行尾多出 ^M。
+　◆◆ 文本跨平台交换时先确认换行符与 BOM；版本控制系统与脚本应显式声明并统一换行规则，解析器不能假设文件一定使用某种换行符。现有材料自身使用 UTF-8 BOM + CRLF。
+
+五、GBK、GB18030 与中文乱码排查
+GB2312 是 1980 年发布的中文编码国家标准，收录 6763 个汉字；GBK 是 GB2312 的扩展，兼容 GB2312 并增收繁体字与符号（常用口径为 2.1 万余汉字）；GB18030 是现行国家标准（GB 18030—2005、GB 18030—2022），兼容 GBK 与 GB2312，并通过四字节序列覆盖 Unicode 全部码位，是中文环境下与 UTF-8 并存的主要编码。
+乱码排查步骤：
+1. 先看现象：全篇出现“锟斤拷”“烫烫烫”或成串问号，多半是编码用错；只有个别字符异常，多半是字体缺字或文件被截断。
+2. 确认文件真实编码：看是否有 BOM，用十六进制查看开头字节；UTF-8 汉字为 3 字节且首字节多在 E4—E9，GBK 汉字为 2 字节且首字节多在 81—FE。
+3. 用正确编码重新解码；不要用“忽略错误”的方式强行解码后再保存，那会永久损坏原文件。
+4. 若原始编码无法确定，先备份原文件，再分别用 UTF-8、GB18030、Big5 试解码，选择能完整读通且无替换字符的一种。
+5. 修复后统一转换为 UTF-8，并记录原始编码、转换工具与转换日期。
+　◆◆ “锟斤拷”通常来自 UTF-8 的替换字符 U+FFFD（字节 EF BF BD）被当作 GBK 解读；“烫烫烫”来自未初始化的内存被当作文本显示。两者都说明字节被按错误的编码解释，而不是文件本身损坏；存档原则：任何转换前先保存原始文件，不要用编辑器“另存为”覆盖原文件。涉及合同、档案与证据文本时，应记录编码、转换工具与转换日期。
+
+ ◈ 3. 字符保存原则
+　◆◆ 学科术语与日常语词应同时记录中英对应词和定义；查器物构造时，再用定义、实物图与语境核对译词，避免只凭一个英文词确定结构。
+
+1. 记录字符编码。　2. 记录文本语言。　3. 保存原始文本。　4. 记录特殊符号定义。
+5. 避免只依赖专用字体。
+
+6. 对历史文字附带解释。　7. 重要文本保留原文与翻译。
+
+ ◈ 4. 通用知识表示格式
+
+采用 UTF-8 JSON Lines：每条术语记录占一个物理行，每行是一个完整 JSON 对象。书写时字段顺序固定为“术语、原文语言、转写、定义、同义词、相关词、示例、来源、翻译备注”，便于逐行比较；字段名区分大小写，术语值的大小写和规范化形式原样保留。
+“术语、原文语言、定义、来源”为必填字符串；其余字符串可为空，同义词与相关词使用字符串数组。值内含冒号无需转义；双引号、反斜杠和控制字符按 JSON 规则转义，记录内部不得直接换行。行尾即记录结束标记，可使用 CRLF 或 LF，但同一文件应统一。
+完整示例（实际写入时占一行）：
+{“术语”:“函数”,“原文语言”:“zh-CN”,“转写”:“hán shù”,“定义”:“将定义域中每个元素映射到唯一输出值的关系”,“同义词”:[“映射（特定语境）”],“相关词”:[“定义域”,“值域”],“示例”:“f(x)=2x”,“来源”:“现有材料微积分与数学分析函数条目”,“翻译备注”:“英文 function”}
+
+ ◈ 5. 语言濒危与保护
+
+记录：母语者数量。代际传承情况。方言差异。口述故事。语音录音。词典。语法。传统歌曲。仪式语言。地名与专有名词。
+　◆◆ 判断语言濒危的关键指标不是使用者总数，而是孩子是否还在学。爷爷奶奶说、父母不说、孩子不会。这门语言已进入消亡倒计时，许多语言正是这样在三代内消失。
+
+保存语言，不只是保存词语，而是保存一种语言理解世界的方式。
+　◆◆ 一种语言携带着独特的分类世界的方式：哪些植物可食、如何辨识风向、亲属怎么划分。语言消亡如同烧掉一座没有备份的图书馆，其中的地方性知识可能永远无法从翻译中还原。还要保存使用它的社会环境和文化语境。
+
+ ◈ 6. 机器翻译、翻译记忆与术语库
+
+机器翻译（MT）把一种语言的文本自动译成另一种语言。早期以规则与统计方法为主，近年以神经网络模型为主。MT 的输出是概率性的：流畅度提高的同时，仍可能漏译、错译专业术语、数字与否定关系。
+翻译记忆（TM）：把已确认的译文句对存入数据库，新文本进来时检索相似句段，给出“完全匹配”或“模糊匹配”的参考译文，供译员修改后回写。TM 的价值在于同一机构、同一产品的重复内容只译一次，保证前后一致。
+术语库（TB）：记录术语、译名、定义、领域、来源与禁用译名，翻译时自动提示或强制校验。TM 保证句子一致，TB 保证术语一致，两者解决的是不同问题，通常配合使用。
+　◆◆ MT 提供初稿与速度，TM 复用已审译文，TB 锁定术语。缺了 TB，专业文档会出现同一术语多种译法；缺了 TM，前后文风格与句式难以统一；使用机器翻译的边界：涉及法律效力、医疗诊断、药品剂量、安全操作与财务数字的文本，机器译文只能作为参考，必须由具备资质的人员逐句核对并签署；术语与数字应回到原文逐项校验，不能因为译文“读起来通顺”就放行；训练数据与隐私：把机密文档上传到外部翻译服务可能造成泄露。选择服务前须确认数据保存与使用条款，涉密文本应使用本地部署或经批准的专用系统。
+
+ ▍七、词典学：类型、结构、义项与检索
+
+一、词典类型
+按内容：语文词典（解释普通词语）、专科词典（解释某一学科术语）、百科词典（解释事物与概念，兼有词典与百科性质）、双语词典（两种语言对照）、方言词典、古汉语词典。
+按规模与用途：小型（便携、收词少）、中型、大型（收词多、义项全、附丰富用例与词源）；学习词典（面向学习者，例句多、标注细、避免用生词解释生词）。
+按编排：音序（字母／拼音）词典、形序（部首笔画）词典、义类（按意义分类）词典、逆序词典。
+　◆◆ 不同类型的词典回答不同问题：查“这个词什么意思”用语文词典，查“这个术语指什么”用专科词典，查“这个词英文怎么说”用双语词典。选错类型会得到看似正确但不合适的答案。
+
+二、词典的结构
+正文前：凡例（体例说明）、音标与符号说明、略语表、检字表或部首表。
+正文：词条按既定顺序排列，每条含词头（词形、读音、词性）、义项、释义、例证、搭配、语域与来源标注。
+正文后：附录（不规则动词表、度量衡换算、人名地名译名、构词表等）、索引、参考文献。
+　◆◆ 凡例是词典的使用说明书：不读凡例就查词典，容易把缩略语当成释义、把语域标注当成词义。凡例一般说明收词范围、词形处理（是否收录屈折形式）、标音体系与多音字处理方式。
+
+三、义项的划分与排列
+义项是词的一个意义单位。划分依据：意义是否相对独立、能否用同一组搭配与例证覆盖。划分过粗会漏掉重要差别，过细会把同义重复拆碎。
+排列顺序常见三种：①按历史顺序（先本义后引申义，便于看演变）；②按频率顺序（先常用义后罕用义，便于查用）；③按逻辑顺序（先具体后抽象、先本义后比喻）。学习词典多用频率顺序，语文与古汉语词典多用历史或逻辑顺序。
+　◆◆ 一个词条下的多个义项常共用同一个词头，但搭配不同（如“开”：开门／开会／开药／开支）。判断自己用的是哪个义项，看搭配与语境，不要只挑第一个义项。
+
+四、释义原则
+①用同语或下定义的方式释义，不用生僻词解释常用词；②释义可替换：把释义放回原句，句子仍成立且意义不变（“马：一种大型草食哺乳动物”可替换“马跑了”中的“马”）；③区分词义与用法说明；④对多义词分别释义，不把几个义项揉成一句；⑤标注适用对象与范围（如“用于口语”“多指人”）。
+　◆◆ 循环释义是词典的常见毛病（用 A 解释 B，又用 B 解释 A）。遇到这种情况，换查另一部词典或查该词的例证。
+
+五、标注体系
+词性标注（n.／v.／adj.／adv. 等）、读音与重音、屈折形式（复数、过去式、过去分词）、搭配与语法框架（及物／不及物、常用介词）、语域（口语、书面、正式、俚语、贬义）、地域（英式／美式／方言）、学科（医、法、计）、词源、年代（古、旧、废）、使用频率、与同义反义提示。
+　◆◆ 标注是释义的一部分：同一个词标为“口语”与标为“书面”时，理解与翻译都可能不同。抄录词条时应连同标注一起抄。
+
+六、检索方式
+音序检索：按读音查（汉语拼音、注音；英语按字母顺序）。形序检索：按部首＋笔画或四角号码查（汉字）。义类检索：按意义类别查（适合写作时找词）。逆序检索：按词尾查（适合查韵脚与构词）。电子词典与在线词典还支持模糊匹配、通配符与全文检索。
+　◆◆ 纸质词典的三种基本检索法是音序、形序与义类；部首检字法的完整步骤；查不到词时的排查顺序：确认词形（是否该查原形或词干）→ 确认检索法是否用对 → 确认词典是否收该词（小词典可能不收生僻词或新词）→ 换更大的词典或专业词典。
+
+
+
