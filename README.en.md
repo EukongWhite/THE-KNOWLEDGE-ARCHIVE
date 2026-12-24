@@ -84,15 +84,9 @@ Opening the File
 3. Use a font that supports both Chinese and mathematical symbols, such as Microsoft YaHei, Noto Sans CJK SC, or an appropriate monospaced CJK font.
 4. The original archive is approximately 3.11 MiB, so ordinary desktop text editors can open it. If a mobile editor becomes sluggish, switch to one designed for large files.
 
-Effective Search Methods
+Preservation Method
 
-  What you want to find                   	Suggested search terms                  
-  A particular volume                     	A volume number combined with part of its Chinese title, e.g. 第七卷 (Volume 7) or 微积分 (calculus)
-  Body volume headings only, with fewer table-of-contents matches	Use the editor's regular-expression search: ^ {6}第.+卷
-  Top-level sections within a volume      	Navigate to that volume, then search for ▍
-  A formula or phenomenon                 	Search directly for symbols and Chinese aliases, e.g. 欧姆 (Ohm), V=IR, 硬磁 (hard magnetic), or 熵 (entropy)
-  Code                                    	Search for language fences, such as ```python or ```sql
-  Safety restrictions                     	Search for 安全边界 (safety boundary), 禁忌 (contraindications), 不得 (must not), or 适用条件 (conditions of applicability)
+Please help human civilization preserve this information, and all the knowledge that accompanies it, for ages to come.
 
 ---
 
