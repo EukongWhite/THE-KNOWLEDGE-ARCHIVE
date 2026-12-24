@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="420" viewBox="0 0 1400 420" role="img" aria-labelledby="title desc">
+  <title id="title">THE KNOWLEDGE ARCHIVE THE KNOWLEDGE ARCHIVE</title>
+  <desc id="desc">人类文明百科全书，90卷，包含十幕与附录。深蓝、紫色、青色与金色交织的动态星图横幅。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090D2B"/>
+      <stop offset="36%" stop-color="#241252"/>
+      <stop offset="70%" stop-color="#123B63"/>
+      <stop offset="100%" stop-color="#071E33"/>
+      <animate attributeName="x1" values="0;0.2;0" dur="18s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0"/>
+      <stop offset="28%" stop-color="#22D3EE"/>
+      <stop offset="55%" stop-color="#A78BFA"/>
+      <stop offset="78%" stop-color="#F472B6"/>
+      <stop offset="100%" stop-color="#FBBF24" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="core">
+      <stop offset="0%" stop-color="#FEF3C7" stop-opacity=".95"/>
+      <stop offset="30%" stop-color="#FBBF24" stop-opacity=".55"/>
+      <stop offset="65%" stop-color="#8B5CF6" stop-opacity=".2"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#A5F3FC" stroke-opacity=".07" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .title{font-family:"Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;font-weight:800;fill:#fff;letter-spacing:5px}
+      .latin{font-family:Inter,system-ui,sans-serif;font-weight:700;fill:#CFFAFE;letter-spacing:7px}
+      .body{font-family:"Noto Sans SC","Microsoft YaHei",system-ui,sans-serif;fill:#E2E8F0}
+      .mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-weight:700;fill:#F8FAFC;letter-spacing:1px}
+      .star{animation:twinkle 4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      .star:nth-child(3n){animation-delay:-1.4s}.star:nth-child(4n){animation-delay:-2.7s}
+      .orbit{animation:spin 26s linear infinite;transform-origin:1135px 195px}
+      .orbit2{animation:spin 18s linear infinite reverse;transform-origin:1135px 195px}
+      .pulse{animation:pulse 4.8s ease-in-out infinite}
+      .drift{animation:drift 12s ease-in-out infinite alternate}
+      @keyframes twinkle{0%,100%{opacity:.25;transform:scale(.8)}50%{opacity:1;transform:scale(1.35)}}
+      @keyframes spin{to{transform:rotate(360deg)}}
+      @keyframes pulse{0%,100%{opacity:.72}50%{opacity:1}}
+      @keyframes drift{to{transform:translateX(24px) translateY(-8px)}}
+      @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+    </style>
+  </defs>
+
+  <rect width="1400" height="420" rx="30" fill="url(#bg)"/>
+  <rect width="1400" height="420" rx="30" fill="url(#grid)"/>
+  <circle cx="190" cy="70" r="220" fill="#7C3AED" opacity=".11" class="drift"/>
+  <circle cx="920" cy="380" r="260" fill="#06B6D4" opacity=".1"/>
+
+  <g fill="#E0F2FE">
+    <circle class="star" cx="64" cy="62" r="2"/><circle class="star" cx="142" cy="34" r="1.5"/>
+    <circle class="star" cx="278" cy="58" r="2"/><circle class="star" cx="395" cy="31" r="1.5"/>
+    <circle class="star" cx="520" cy="74" r="1.7"/><circle class="star" cx="690" cy="36" r="2"/>
+    <circle class="star" cx="846" cy="62" r="1.5"/><circle class="star" cx="1000" cy="40" r="2"/>
+    <circle class="star" cx="1260" cy="55" r="1.7"/><circle class="star" cx="1340" cy="115" r="2"/>
+    <circle class="star" cx="870" cy="315" r="1.5"/><circle class="star" cx="965" cy="362" r="2"/>
+    <circle class="star" cx="1240" cy="350" r="2"/><circle class="star" cx="1320" cy="285" r="1.5"/>
+  </g>
+
+  <path d="M0 330 C250 270 410 395 660 330 S1080 245 1400 330" fill="none" stroke="url(#ribbon)" stroke-width="2.5" opacity=".7" class="pulse"/>
+  <path d="M0 346 C260 285 430 410 700 342 S1110 270 1400 346" fill="none" stroke="url(#ribbon)" stroke-width="1" opacity=".35"/>
+
+  <g class="pulse">
+    <circle cx="1135" cy="195" r="175" fill="url(#core)"/>
+  </g>
+  <g class="orbit" fill="none">
+    <ellipse cx="1135" cy="195" rx="150" ry="64" transform="rotate(-24 1135 195)" stroke="#67E8F9" stroke-opacity=".6" stroke-width="1.5"/>
+    <circle cx="1000" cy="140" r="5" fill="#FBBF24" filter="url(#glow)"/>
+    <circle cx="1268" cy="245" r="4" fill="#22D3EE" filter="url(#glow)"/>
+  </g>
+  <g class="orbit2" fill="none">
+    <ellipse cx="1135" cy="195" rx="112" ry="112" transform="rotate(28 1135 195)" stroke="#F0ABFC" stroke-opacity=".55" stroke-width="1.5" stroke-dasharray="7 10"/>
+    <circle cx="1210" cy="110" r="4.5" fill="#F472B6" filter="url(#glow)"/>
+  </g>
+  <circle cx="1135" cy="195" r="54" fill="#FDE68A" opacity=".12"/>
+  <circle cx="1135" cy="195" r="32" fill="#FEF3C7" opacity=".92" filter="url(#glow)"/>
+  <path d="M1135 151l10 34 34 10-34 10-10 34-10-34-34-10 34-10z" fill="#fff" opacity=".94"/>
+
+  <rect x="70" y="48" width="258" height="32" rx="16" fill="#22D3EE" opacity=".13" stroke="#67E8F9" stroke-opacity=".55"/>
+  <text x="199" y="69" text-anchor="middle" class="mono" font-size="13">KNOWLEDGE · ARCHIVE · v3.0</text>
+
+  <text x="70" y="151" class="title" font-size="45">THE KNOWLEDGE ARCHIVE</text>
+  <text x="72" y="196" class="latin" font-size="23">KNOWLEDGE · SCIENCE · CIVILIZATION</text>
+  <text x="72" y="242" class="body" font-size="24" letter-spacing="2">AN ENCYCLOPEDIA OF HUMAN CIVILIZATION</text>
+  <text x="72" y="282" class="body" font-size="18" opacity=".88">Follow a sinking star beyond the limits of imagination</text>
+
+  <g transform="translate(70 322)">
+    <rect width="138" height="38" rx="19" fill="#22D3EE" opacity=".18" stroke="#67E8F9" stroke-opacity=".55"/>
+    <text x="69" y="24" text-anchor="middle" class="mono" font-size="14">90 VOLUMES</text>
+    <rect x="150" width="198" height="38" rx="19" fill="#A78BFA" opacity=".2" stroke="#C4B5FD" stroke-opacity=".55"/>
+    <text x="249" y="24" text-anchor="middle" class="mono" font-size="14">10 ACTS + APPENDIX</text>
+    <rect x="360" width="158" height="38" rx="19" fill="#FBBF24" opacity=".17" stroke="#FCD34D" stroke-opacity=".55"/>
+    <text x="439" y="24" text-anchor="middle" class="mono" font-size="14">UTF-8 · TXT</text>
+  </g>
+
+  <rect x="1" y="1" width="1398" height="418" rx="29" fill="none" stroke="#A5F3FC" stroke-opacity=".2" stroke-width="2"/>
+</svg>
